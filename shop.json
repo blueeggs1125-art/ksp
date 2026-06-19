@@ -10,6 +10,90 @@
                 "bonus": null,
                 "bonusItems": null,
                 "checkoutId": null,
+                "description": "每个卡包内含：\n• 7 张澳新风暴套装卡牌\n• 至少 2 张限定或更高稀有度卡牌\n• 至少 1 张特殊或精英卡牌\n• 有几率掉落万能牌和闪卡\n\n澳新风暴，KARDS 第 11 个大型扩展包，部署 88 张新卡，外加一系列预备回归卡牌。该扩展包聚焦太平洋战场，引入全新盟国阵营澳新军团。澳新风暴还新增了预报机制，让您能够驾驭太平洋多变气候，解锁强力天气卡牌，进而主导战场局势。同时，日苏两国也终于在本次扩展包迎来了专属研发卡牌。调整您的战术，探索强力组合，运用全新战略重塑战场。",
+                "diamonds": 1200,
+                "discount": null,
+                "endDate": null,
+                "entitlementName": null,
+                "fulfilAfter": null,
+                "gold": null,
+                "items": [
+                    {
+                        "data": {
+                            "cardCount": 7,
+                            "cardSet": "OceaniaStorm",
+                            "faction": null,
+                            "guaranteedGoldCards": 0,
+                            "itemType": "pack",
+                            "packId": null,
+                            "packIds": null,
+                            "rarityMin": {}
+                        },
+                        "qty": 30
+                    }
+                ],
+                "limit": 20,
+                "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_30_oceania_storm_officer_packs/oceaniastormofficer30.jpg",
+                "offerId": 6846150,
+                "offerName": "offer_30_oceania_storm_officer_packs",
+                "priority": 5,
+                "purchased": null,
+                "real": null,
+                "slotType": null,
+                "slotValue": null,
+                "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                "startDate": null,
+                "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_30_oceania_storm_officer_packs/oceaniastormofficer30.jpg",
+                "timed": null,
+                "title": "30 个澳新风暴军官卡包"
+            },
+            {
+                "adContext": null,
+                "bonus": null,
+                "bonusItems": null,
+                "checkoutId": null,
+                "description": "每个卡包内含：\n• 5 张澳新风暴套装卡牌\n• 至少 1 张限定或更高稀有度卡牌\n\n澳新风暴，KARDS 第 11 个大型扩展包，部署 88 张新卡，外加一系列预备回归卡牌。该扩展包聚焦太平洋战场，引入全新盟国阵营澳新军团。澳新风暴还新增了预报机制，让您能够驾驭太平洋多变气候，解锁强力天气卡牌，进而主导战场局势。同时，日苏两国也终于在本次扩展包迎来了专属研发卡牌。调整您的战术，探索强力组合，运用全新战略重塑战场。",
+                "diamonds": 399,
+                "discount": null,
+                "endDate": null,
+                "entitlementName": null,
+                "fulfilAfter": null,
+                "gold": null,
+                "items": [
+                    {
+                        "data": {
+                            "cardCount": 5,
+                            "cardSet": "OceaniaStorm",
+                            "faction": null,
+                            "guaranteedGoldCards": 0,
+                            "itemType": "pack",
+                            "packId": null,
+                            "packIds": null,
+                            "rarityMin": {}
+                        },
+                        "qty": 30
+                    }
+                ],
+                "limit": 100,
+                "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_30_oceania_storm_packs/oceaniastorm30.jpg",
+                "offerId": 6846287,
+                "offerName": "offer_30_oceania_storm_packs",
+                "priority": 7,
+                "purchased": null,
+                "real": null,
+                "slotType": null,
+                "slotValue": null,
+                "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_30_oceania_storm_packs/oceaniastorm30.jpg",
+                "startDate": null,
+                "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_30_oceania_storm_packs/oceaniastorm30.jpg",
+                "timed": null,
+                "title": "30 个澳新风暴卡包"
+            },
+            {
+                "adContext": null,
+                "bonus": null,
+                "bonusItems": null,
+                "checkoutId": null,
                 "description": "每个卡包内含：\n•7张核心卡牌\n•至少2张限定或更高等级的卡牌\n•至少1张特殊或精英卡牌\n•可能掉落万能牌和闪卡\n\n核心卡包包含您开始建立收藏所需的全部卡牌。其包含的卡牌来自所有主国（德国，英国，苏联，美国和日本）与以下盟国：法国，意大利和波兰。",
                 "diamonds": 1200,
                 "discount": null,
@@ -46,48 +130,6 @@
                 "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_30_core_officer_packs_backup_offer/30_corepacks-officer_shop.jpg",
                 "timed": null,
                 "title": "30个军官卡包 - 核心套装"
-            },
-            {
-                "adContext": null,
-                "bonus": null,
-                "bonusItems": null,
-                "checkoutId": null,
-                "description": "每个卡包内含：\n• 7 张核心卡牌\n• 至少 2 张限定或更高稀有度卡牌\n• 至少 1 张特殊或精英卡牌\n• 可能掉落万能牌和闪卡\n\n核心卡包包含您起步所需的全部卡牌。核心卡池收录了所有主国（德国、英国、苏联、美国和日本）以及所有盟国（法国、意大利、波兰和芬兰）的卡牌。军官卡包内含更多卡牌和更高稀有度的卡牌。",
-                "diamonds": 850,
-                "discount": null,
-                "endDate": null,
-                "entitlementName": null,
-                "fulfilAfter": null,
-                "gold": null,
-                "items": [
-                    {
-                        "data": {
-                            "cardCount": 7,
-                            "cardSet": "Core",
-                            "faction": null,
-                            "guaranteedGoldCards": 0,
-                            "itemType": "pack",
-                            "packId": null,
-                            "packIds": null,
-                            "rarityMin": {}
-                        },
-                        "qty": 20
-                    }
-                ],
-                "limit": 1,
-                "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_20_officer_packs_-_core_-_backup_offer/core_packs_officer_20_v2_1.jpg",
-                "offerId": 6772326,
-                "offerName": "offer_20_officer_packs_-_core_-_backup_offer",
-                "priority": 1002,
-                "purchased": null,
-                "real": null,
-                "slotType": null,
-                "slotValue": null,
-                "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_20_officer_packs_-_core_-_backup_offer/core_packs_officer_20_v2_1.jpg",
-                "startDate": null,
-                "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_20_officer_packs_-_core_-_backup_offer/core_packs_officer_20_v2_1.jpg",
-                "timed": null,
-                "title": "20个军官卡包 - 核心套装"
             }
         ],
         "startDate": "2018-01-01T00:00:00"
@@ -286,7 +328,14 @@
                 {
                     "adContext": null,
                     "bonus": null,
-                    "bonusItems": null,
+                    "bonusItems": [
+                        {
+                            "data": {
+                                "itemType": "diamonds"
+                            },
+                            "qty": 155
+                        }
+                    ],
                     "checkoutId": null,
                     "description": "一杯钻石具有优惠，内含380颗钻石。钻石可以用于在商店中购买卡包、捆绑包特惠和装备。",
                     "diamonds": null,
@@ -330,7 +379,14 @@
                 {
                     "adContext": null,
                     "bonus": null,
-                    "bonusItems": null,
+                    "bonusItems": [
+                        {
+                            "data": {
+                                "itemType": "diamonds"
+                            },
+                            "qty": 260
+                        }
+                    ],
                     "checkoutId": null,
                     "description": "一帽钻石非常合算，内含570颗钻石。钻石可以用于在商店中购买卡包、捆绑包特惠和装备。",
                     "diamonds": null,
@@ -374,7 +430,14 @@
                 {
                     "adContext": null,
                     "bonus": null,
-                    "bonusItems": null,
+                    "bonusItems": [
+                        {
+                            "data": {
+                                "itemType": "diamonds"
+                            },
+                            "qty": 600
+                        }
+                    ],
                     "checkoutId": null,
                     "description": "一箱钻石具有大幅优惠，内含1200颗钻石。钻石可以用于在商店中购买卡包、捆绑包特惠和装备。",
                     "diamonds": null,
@@ -933,7 +996,7 @@
                     "offerId": 6794775,
                     "offerName": "battle_pass_06/26",
                     "priority": null,
-                    "purchased": true,
+                    "purchased": null,
                     "real": 80.0,
                     "slotType": null,
                     "slotValue": null,
@@ -945,57 +1008,6 @@
                 }
             ],
             "startDate": "2026-06-01T00:00:00"
-        },
-        {
-            "endDate": "2099-01-01T00:00:00",
-            "group": 4,
-            "groupId": 3883,
-            "hidden": null,
-            "offers": [
-                {
-                    "adContext": null,
-                    "bonus": null,
-                    "bonusItems": null,
-                    "checkoutId": null,
-                    "description": "每个卡包内含：\n• 7 张澳新风暴套装卡牌\n• 至少 2 张限定或更高稀有度卡牌\n• 至少 1 张特殊或精英卡牌\n• 有几率掉落万能牌和闪卡\n\n澳新风暴，KARDS 第 11 个大型扩展包，部署 88 张新卡，外加一系列预备回归卡牌。该扩展包聚焦太平洋战场，引入全新盟国阵营澳新军团。澳新风暴还新增了预报机制，让您能够驾驭太平洋多变气候，解锁强力天气卡牌，进而主导战场局势。同时，日苏两国也终于在本次扩展包迎来了专属研发卡牌。调整您的战术，探索强力组合，运用全新战略重塑战场。",
-                    "diamonds": 850,
-                    "discount": null,
-                    "endDate": null,
-                    "entitlementName": null,
-                    "fulfilAfter": null,
-                    "gold": null,
-                    "items": [
-                        {
-                            "data": {
-                                "cardCount": 7,
-                                "cardSet": "OceaniaStorm",
-                                "faction": null,
-                                "guaranteedGoldCards": 0,
-                                "itemType": "pack",
-                                "packId": null,
-                                "packIds": null,
-                                "rarityMin": {}
-                            },
-                            "qty": 20
-                        }
-                    ],
-                    "limit": null,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/packs_20_oceania_storm_officer_packs/oceaniastormofficer20.jpg",
-                    "offerId": 6846074,
-                    "offerName": "packs_20_oceania_storm_officer_packs",
-                    "priority": null,
-                    "purchased": null,
-                    "real": null,
-                    "slotType": null,
-                    "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-                    "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/packs_20_oceania_storm_officer_packs/oceaniastormofficer20.jpg",
-                    "timed": null,
-                    "title": "20 个澳新风暴军官卡包"
-                }
-            ],
-            "startDate": "2026-06-11T08:50:00"
         },
         {
             "endDate": "2099-01-01T00:00:00",
@@ -1051,7 +1063,7 @@
         {
             "endDate": "2099-01-01T00:00:00",
             "group": 4,
-            "groupId": 3885,
+            "groupId": 3883,
             "hidden": null,
             "offers": [
                 {
@@ -1060,12 +1072,12 @@
                     "bonusItems": null,
                     "checkoutId": null,
                     "description": "每个卡包内含：\n• 7 张澳新风暴套装卡牌\n• 至少 2 张限定或更高稀有度卡牌\n• 至少 1 张特殊或精英卡牌\n• 有几率掉落万能牌和闪卡\n\n澳新风暴，KARDS 第 11 个大型扩展包，部署 88 张新卡，外加一系列预备回归卡牌。该扩展包聚焦太平洋战场，引入全新盟国阵营澳新军团。澳新风暴还新增了预报机制，让您能够驾驭太平洋多变气候，解锁强力天气卡牌，进而主导战场局势。同时，日苏两国也终于在本次扩展包迎来了专属研发卡牌。调整您的战术，探索强力组合，运用全新战略重塑战场。",
-                    "diamonds": 43,
+                    "diamonds": 850,
                     "discount": null,
                     "endDate": null,
                     "entitlementName": null,
                     "fulfilAfter": null,
-                    "gold": 330,
+                    "gold": null,
                     "items": [
                         {
                             "data": {
@@ -1078,13 +1090,13 @@
                                 "packIds": null,
                                 "rarityMin": {}
                             },
-                            "qty": 1
+                            "qty": 20
                         }
                     ],
                     "limit": null,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/packs_1_oceania_storm_officer_pack/oceaniastormofficer1.jpg",
-                    "offerId": 6846083,
-                    "offerName": "packs_1_oceania_storm_officer_pack",
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/packs_20_oceania_storm_officer_packs/oceaniastormofficer20.jpg",
+                    "offerId": 6846074,
+                    "offerName": "packs_20_oceania_storm_officer_packs",
                     "priority": null,
                     "purchased": null,
                     "real": null,
@@ -1092,12 +1104,12 @@
                     "slotValue": null,
                     "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
                     "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/packs_1_oceania_storm_officer_pack/oceaniastormofficer20.jpg",
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/packs_20_oceania_storm_officer_packs/oceaniastormofficer20.jpg",
                     "timed": null,
-                    "title": "1 个澳新风暴军官卡包"
+                    "title": "20 个澳新风暴军官卡包"
                 }
             ],
-            "startDate": "2026-06-11T08:51:00"
+            "startDate": "2026-06-11T08:50:00"
         },
         {
             "endDate": "2099-01-01T00:00:00",
@@ -1146,6 +1158,57 @@
                     "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/packs_20_oceania_storm_packs/oceaniastorm20.jpg",
                     "timed": null,
                     "title": "20 个澳新风暴卡包"
+                }
+            ],
+            "startDate": "2026-06-11T08:51:00"
+        },
+        {
+            "endDate": "2099-01-01T00:00:00",
+            "group": 4,
+            "groupId": 3885,
+            "hidden": null,
+            "offers": [
+                {
+                    "adContext": null,
+                    "bonus": null,
+                    "bonusItems": null,
+                    "checkoutId": null,
+                    "description": "每个卡包内含：\n• 7 张澳新风暴套装卡牌\n• 至少 2 张限定或更高稀有度卡牌\n• 至少 1 张特殊或精英卡牌\n• 有几率掉落万能牌和闪卡\n\n澳新风暴，KARDS 第 11 个大型扩展包，部署 88 张新卡，外加一系列预备回归卡牌。该扩展包聚焦太平洋战场，引入全新盟国阵营澳新军团。澳新风暴还新增了预报机制，让您能够驾驭太平洋多变气候，解锁强力天气卡牌，进而主导战场局势。同时，日苏两国也终于在本次扩展包迎来了专属研发卡牌。调整您的战术，探索强力组合，运用全新战略重塑战场。",
+                    "diamonds": 43,
+                    "discount": null,
+                    "endDate": null,
+                    "entitlementName": null,
+                    "fulfilAfter": null,
+                    "gold": 330,
+                    "items": [
+                        {
+                            "data": {
+                                "cardCount": 7,
+                                "cardSet": "OceaniaStorm",
+                                "faction": null,
+                                "guaranteedGoldCards": 0,
+                                "itemType": "pack",
+                                "packId": null,
+                                "packIds": null,
+                                "rarityMin": {}
+                            },
+                            "qty": 1
+                        }
+                    ],
+                    "limit": null,
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/packs_1_oceania_storm_officer_pack/oceaniastormofficer1.jpg",
+                    "offerId": 6846083,
+                    "offerName": "packs_1_oceania_storm_officer_pack",
+                    "priority": null,
+                    "purchased": null,
+                    "real": null,
+                    "slotType": null,
+                    "slotValue": null,
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "startDate": null,
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/packs_1_oceania_storm_officer_pack/oceaniastormofficer20.jpg",
+                    "timed": null,
+                    "title": "1 个澳新风暴军官卡包"
                 }
             ],
             "startDate": "2026-06-11T08:51:00"
@@ -1253,447 +1316,9 @@
             "startDate": "2026-06-11T08:52:00"
         },
         {
-            "endDate": "2026-06-15T11:00:00",
-            "group": 1,
-            "groupId": 3889,
-            "hidden": null,
-            "offers": [
-                {
-                    "adContext": null,
-                    "bonus": null,
-                    "bonusItems": null,
-                    "checkoutId": null,
-                    "description": "获取澳新风暴高级版捆绑包，享受全新 KARDS 扩展包。本次优惠包含全新卡包（包括闪卡卡包）、表情、全新头像、澳新风暴卡背、互动式折边帽桌饰以及中立总部达尔文要塞。",
-                    "diamonds": 1200,
-                    "discount": null,
-                    "endDate": null,
-                    "entitlementName": null,
-                    "fulfilAfter": null,
-                    "gold": null,
-                    "items": [
-                        {
-                            "data": {
-                                "itemType": "prop",
-                                "name": "item_Slouch_hat"
-                            },
-                            "qty": 1
-                        },
-                        {
-                            "data": {
-                                "dust": null,
-                                "isGold": false,
-                                "itemType": "card",
-                                "name": "card_location_fortress_darwin_neutral"
-                            },
-                            "qty": 1
-                        },
-                        {
-                            "data": {
-                                "itemType": "cardback",
-                                "name": "cardback_oceania-storm_alt"
-                            },
-                            "qty": 1
-                        },
-                        {
-                            "data": {
-                                "itemType": "avatar",
-                                "name": "avatar_nzans"
-                            },
-                            "qty": 1
-                        },
-                        {
-                            "data": {
-                                "itemType": "emote",
-                                "name": "emote_feeling_under"
-                            },
-                            "qty": 1
-                        },
-                        {
-                            "data": {
-                                "cardCount": 7,
-                                "cardSet": "OceaniaStorm",
-                                "faction": null,
-                                "guaranteedGoldCards": 0,
-                                "itemType": "pack",
-                                "packId": null,
-                                "packIds": null,
-                                "rarityMin": {}
-                            },
-                            "qty": 25
-                        },
-                        {
-                            "data": {
-                                "cardCount": 5,
-                                "cardSet": "OceaniaStorm",
-                                "faction": null,
-                                "guaranteedGoldCards": 5,
-                                "itemType": "pack",
-                                "packId": null,
-                                "packIds": null,
-                                "rarityMin": {}
-                            },
-                            "qty": 10
-                        },
-                        {
-                            "data": {
-                                "cardCount": 5,
-                                "cardSet": "OceaniaStorm",
-                                "faction": null,
-                                "guaranteedGoldCards": 0,
-                                "itemType": "pack",
-                                "packId": null,
-                                "packIds": null,
-                                "rarityMin": {}
-                            },
-                            "qty": 10
-                        }
-                    ],
-                    "limit": 0,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_oceania_storm_premium/oceania_storm_premium_square_chinese.jpg",
-                    "offerId": 6846097,
-                    "offerName": "offer_oceania_storm_premium",
-                    "priority": 1,
-                    "purchased": true,
-                    "real": null,
-                    "slotType": "best_value",
-                    "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_oceania_storm_premium/oceania_storm_premium_shop_chinese.jpg",
-                    "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_oceania_storm_premium/oceania_storm_premium_shop_chinese.jpg",
-                    "timed": null,
-                    "title": "澳新风暴高级版"
-                }
-            ],
-            "startDate": "2026-06-11T08:59:00"
-        },
-        {
-            "endDate": "2026-06-15T11:00:00",
-            "group": 1,
-            "groupId": 3891,
-            "hidden": null,
-            "offers": [
-                {
-                    "adContext": null,
-                    "bonus": null,
-                    "bonusItems": null,
-                    "checkoutId": null,
-                    "description": "获取澳新风暴特惠版，内含全新卡包，折边帽桌饰，可用于所有国家。",
-                    "diamonds": 99,
-                    "discount": null,
-                    "endDate": null,
-                    "entitlementName": null,
-                    "fulfilAfter": null,
-                    "gold": null,
-                    "items": [
-                        {
-                            "data": {
-                                "itemType": "prop",
-                                "name": "item_Slouch_hat"
-                            },
-                            "qty": 1
-                        },
-                        {
-                            "data": {
-                                "cardCount": 7,
-                                "cardSet": "OceaniaStorm",
-                                "faction": null,
-                                "guaranteedGoldCards": 0,
-                                "itemType": "pack",
-                                "packId": null,
-                                "packIds": null,
-                                "rarityMin": {}
-                            },
-                            "qty": 1
-                        },
-                        {
-                            "data": {
-                                "cardCount": 5,
-                                "cardSet": "OceaniaStorm",
-                                "faction": null,
-                                "guaranteedGoldCards": 0,
-                                "itemType": "pack",
-                                "packId": null,
-                                "packIds": null,
-                                "rarityMin": {}
-                            },
-                            "qty": 3
-                        }
-                    ],
-                    "limit": 0,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_oceania_storm_special/oceania_storm_special_square.jpg",
-                    "offerId": 6846126,
-                    "offerName": "offer_oceania_storm_special",
-                    "priority": 2,
-                    "purchased": null,
-                    "real": null,
-                    "slotType": "new_content",
-                    "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_oceania_storm_special/oceania_storm_special_shop.jpg",
-                    "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_oceania_storm_special/oceania_storm_special_shop.jpg",
-                    "timed": null,
-                    "title": "澳新风暴特惠版"
-                }
-            ],
-            "startDate": "2026-06-11T09:01:00"
-        },
-        {
-            "endDate": "2026-06-15T11:00:00",
-            "group": 1,
-            "groupId": 3892,
-            "hidden": null,
-            "offers": [
-                {
-                    "adContext": null,
-                    "bonus": null,
-                    "bonusItems": null,
-                    "checkoutId": null,
-                    "description": "入手澳新风暴必备版，内含全新卡包、澳新风暴卡背以及中立总部达尔文要塞。",
-                    "diamonds": 199,
-                    "discount": null,
-                    "endDate": null,
-                    "entitlementName": null,
-                    "fulfilAfter": null,
-                    "gold": null,
-                    "items": [
-                        {
-                            "data": {
-                                "itemType": "cardback",
-                                "name": "cardback_oceania-storm_alt"
-                            },
-                            "qty": 1
-                        },
-                        {
-                            "data": {
-                                "dust": null,
-                                "isGold": false,
-                                "itemType": "card",
-                                "name": "card_location_fortress_darwin_neutral"
-                            },
-                            "qty": 1
-                        },
-                        {
-                            "data": {
-                                "cardCount": 7,
-                                "cardSet": "OceaniaStorm",
-                                "faction": null,
-                                "guaranteedGoldCards": 0,
-                                "itemType": "pack",
-                                "packId": null,
-                                "packIds": null,
-                                "rarityMin": {}
-                            },
-                            "qty": 2
-                        },
-                        {
-                            "data": {
-                                "cardCount": 5,
-                                "cardSet": "OceaniaStorm",
-                                "faction": null,
-                                "guaranteedGoldCards": 0,
-                                "itemType": "pack",
-                                "packId": null,
-                                "packIds": null,
-                                "rarityMin": {}
-                            },
-                            "qty": 2
-                        }
-                    ],
-                    "limit": 0,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_oceania_storm_essentials/oceania_storm_essentials_square.jpg",
-                    "offerId": 6846128,
-                    "offerName": "offer_oceania_storm_essentials",
-                    "priority": 3,
-                    "purchased": null,
-                    "real": null,
-                    "slotType": "just_released",
-                    "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-                    "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_oceania_storm_essentials/oceania_storm_essentials_shop.jpg",
-                    "timed": null,
-                    "title": "澳新风暴必备版"
-                }
-            ],
-            "startDate": "2026-06-11T09:06:00"
-        },
-        {
-            "endDate": "2026-06-15T11:00:00",
-            "group": 1,
-            "groupId": 3893,
-            "hidden": null,
-            "offers": [
-                {
-                    "adContext": null,
-                    "bonus": null,
-                    "bonusItems": null,
-                    "checkoutId": null,
-                    "description": "每个卡包内含：\n• 7 张澳新风暴套装卡牌\n• 至少 2 张限定或更高稀有度卡牌\n• 至少 1 张特殊或精英卡牌\n• 有几率掉落万能牌和闪卡\n\n澳新风暴，KARDS 第 11 个大型扩展包，部署 88 张新卡，外加一系列预备回归卡牌。该扩展包聚焦太平洋战场，引入全新盟国阵营澳新军团。澳新风暴还新增了预报机制，让您能够驾驭太平洋多变气候，解锁强力天气卡牌，进而主导战场局势。同时，日苏两国也终于在本次扩展包迎来了专属研发卡牌。调整您的战术，探索强力组合，运用全新战略重塑战场。",
-                    "diamonds": 1200,
-                    "discount": null,
-                    "endDate": null,
-                    "entitlementName": null,
-                    "fulfilAfter": null,
-                    "gold": null,
-                    "items": [
-                        {
-                            "data": {
-                                "cardCount": 7,
-                                "cardSet": "OceaniaStorm",
-                                "faction": null,
-                                "guaranteedGoldCards": 0,
-                                "itemType": "pack",
-                                "packId": null,
-                                "packIds": null,
-                                "rarityMin": {}
-                            },
-                            "qty": 30
-                        }
-                    ],
-                    "limit": 20,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_30_oceania_storm_officer_packs/oceaniastormofficer30.jpg",
-                    "offerId": 6846150,
-                    "offerName": "offer_30_oceania_storm_officer_packs",
-                    "priority": 5,
-                    "purchased": null,
-                    "real": null,
-                    "slotType": "just_released",
-                    "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-                    "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_30_oceania_storm_officer_packs/oceaniastormofficer30.jpg",
-                    "timed": null,
-                    "title": "30 个澳新风暴军官卡包"
-                }
-            ],
-            "startDate": "2026-06-11T09:07:00"
-        },
-        {
-            "endDate": "2026-06-15T11:00:00",
-            "group": 1,
-            "groupId": 3894,
-            "hidden": null,
-            "offers": [
-                {
-                    "adContext": null,
-                    "bonus": null,
-                    "bonusItems": null,
-                    "checkoutId": null,
-                    "description": "拿下澳新风暴基础版捆绑包，内含全新卡包和“干嘛阴沉着脸？”表情，可用于所有国家。",
-                    "diamonds": 48,
-                    "discount": null,
-                    "endDate": null,
-                    "entitlementName": null,
-                    "fulfilAfter": null,
-                    "gold": null,
-                    "items": [
-                        {
-                            "data": {
-                                "itemType": "emote",
-                                "name": "emote_feeling_under"
-                            },
-                            "qty": 1
-                        },
-                        {
-                            "data": {
-                                "cardCount": 7,
-                                "cardSet": "OceaniaStorm",
-                                "faction": null,
-                                "guaranteedGoldCards": 0,
-                                "itemType": "pack",
-                                "packId": null,
-                                "packIds": null,
-                                "rarityMin": {}
-                            },
-                            "qty": 1
-                        },
-                        {
-                            "data": {
-                                "cardCount": 5,
-                                "cardSet": "OceaniaStorm",
-                                "faction": null,
-                                "guaranteedGoldCards": 0,
-                                "itemType": "pack",
-                                "packId": null,
-                                "packIds": null,
-                                "rarityMin": {}
-                            },
-                            "qty": 1
-                        }
-                    ],
-                    "limit": 0,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_oceania_storm_basic/oceania_storm_basic_square_chinese02.jpg",
-                    "offerId": 6846119,
-                    "offerName": "offer_oceania_storm_basic",
-                    "priority": 4,
-                    "purchased": null,
-                    "real": null,
-                    "slotType": "for_you",
-                    "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_oceania_storm_basic/oceania_storm_basic_shop_chinese02.jpg",
-                    "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_oceania_storm_basic/oceania_storm_basic_shop_chinese02.jpg",
-                    "timed": null,
-                    "title": "澳新风暴基础版"
-                }
-            ],
-            "startDate": "2026-06-11T09:38:00"
-        },
-        {
-            "endDate": "2026-06-15T11:00:00",
-            "group": 1,
-            "groupId": 3895,
-            "hidden": null,
-            "offers": [
-                {
-                    "adContext": null,
-                    "bonus": null,
-                    "bonusItems": null,
-                    "checkoutId": null,
-                    "description": "每个卡包内含：\n• 5 张澳新风暴套装卡牌\n• 至少 1 张限定或更高稀有度卡牌\n\n澳新风暴，KARDS 第 11 个大型扩展包，部署 88 张新卡，外加一系列预备回归卡牌。该扩展包聚焦太平洋战场，引入全新盟国阵营澳新军团。澳新风暴还新增了预报机制，让您能够驾驭太平洋多变气候，解锁强力天气卡牌，进而主导战场局势。同时，日苏两国也终于在本次扩展包迎来了专属研发卡牌。调整您的战术，探索强力组合，运用全新战略重塑战场。",
-                    "diamonds": 399,
-                    "discount": null,
-                    "endDate": null,
-                    "entitlementName": null,
-                    "fulfilAfter": null,
-                    "gold": null,
-                    "items": [
-                        {
-                            "data": {
-                                "cardCount": 5,
-                                "cardSet": "OceaniaStorm",
-                                "faction": null,
-                                "guaranteedGoldCards": 0,
-                                "itemType": "pack",
-                                "packId": null,
-                                "packIds": null,
-                                "rarityMin": {}
-                            },
-                            "qty": 30
-                        }
-                    ],
-                    "limit": 100,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_30_oceania_storm_packs/oceaniastorm30.jpg",
-                    "offerId": 6846287,
-                    "offerName": "offer_30_oceania_storm_packs",
-                    "priority": null,
-                    "purchased": null,
-                    "real": null,
-                    "slotType": null,
-                    "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_30_oceania_storm_packs/oceaniastorm30.jpg",
-                    "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_30_oceania_storm_packs/oceaniastorm30.jpg",
-                    "timed": null,
-                    "title": "30 个澳新风暴卡包"
-                }
-            ],
-            "startDate": "2026-06-11T11:00:00"
-        },
-        {
-            "endDate": "2026-06-12T11:00:00",
+            "endDate": "2026-06-19T11:00:00",
             "group": 2,
-            "groupId": 3739,
+            "groupId": 3746,
             "hidden": null,
             "offers": [
                 {
@@ -1701,8 +1326,8 @@
                     "bonus": null,
                     "bonusItems": null,
                     "checkoutId": null,
-                    "description": "2025 秋季 版",
-                    "diamonds": 350,
+                    "description": "健身",
+                    "diamonds": 200,
                     "discount": null,
                     "endDate": null,
                     "entitlementName": null,
@@ -1712,169 +1337,25 @@
                         {
                             "data": {
                                 "itemType": "deck",
-                                "name": "deck_japan_welcome_to_the_jungle"
+                                "name": "deck_soviet_body_building"
                             },
                             "qty": 1
                         }
                     ],
                     "limit": null,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_japan_welcome_to_the_jungle/welcome_to_the_jungle_store-image.jpg",
-                    "offerId": 6801085,
-                    "offerName": "deck_deck_japan_welcome_to_the_jungle",
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_soviet_body_building/bodybuilding_shop_image.jpg",
+                    "offerId": 6846313,
+                    "offerName": "deck_deck_soviet_body_building",
                     "priority": null,
                     "purchased": null,
                     "real": null,
                     "slotType": "",
                     "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_soviet_body_building/bodybuilding_shop_image.jpg",
                     "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_japan_welcome_to_the_jungle/welcome_to_the_jungle_store-image.jpg",
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_soviet_body_building/bodybuilding_shop_image.jpg",
                     "timed": null,
-                    "title": "欢迎来到丛林"
-                },
-                {
-                    "adContext": null,
-                    "bonus": null,
-                    "bonusItems": null,
-                    "checkoutId": null,
-                    "description": "这是对现有卡牌的卡图更改，并非卡牌本身。仅会改变卡牌的视觉风格，其效果保持不变。",
-                    "diamonds": 48,
-                    "discount": null,
-                    "endDate": null,
-                    "entitlementName": null,
-                    "fulfilAfter": null,
-                    "gold": null,
-                    "items": [
-                        {
-                            "data": {
-                                "itemType": "alt_art",
-                                "name": "alt_1_card_unit_swordfish"
-                            },
-                            "qty": 1
-                        }
-                    ],
-                    "limit": null,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-                    "offerId": 17200,
-                    "offerName": "alt_art_alt_1_card_unit_swordfish",
-                    "priority": null,
-                    "purchased": null,
-                    "real": null,
-                    "slotType": "",
-                    "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-                    "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-                    "timed": null,
-                    "title": "剑鱼 Mk I"
-                },
-                {
-                    "adContext": null,
-                    "bonus": null,
-                    "bonusItems": null,
-                    "checkoutId": null,
-                    "description": "使用这款精英头像定义您的领导力。",
-                    "diamonds": 290,
-                    "discount": null,
-                    "endDate": null,
-                    "entitlementName": null,
-                    "fulfilAfter": null,
-                    "gold": null,
-                    "items": [
-                        {
-                            "data": {
-                                "itemType": "avatar",
-                                "name": "avatar_folgore"
-                            },
-                            "qty": 1
-                        }
-                    ],
-                    "limit": null,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/avatar_avatar_folgore/t_portrait_elite_folgore.jpg",
-                    "offerId": 6790694,
-                    "offerName": "avatar_avatar_folgore",
-                    "priority": null,
-                    "purchased": null,
-                    "real": null,
-                    "slotType": "",
-                    "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-                    "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/avatar_avatar_folgore/t_portrait_elite_folgore.jpg",
-                    "timed": null,
-                    "title": "雷电"
-                },
-                {
-                    "adContext": null,
-                    "bonus": null,
-                    "bonusItems": null,
-                    "checkoutId": null,
-                    "description": "第12航空队在第二次世界大战期间在美国成立，是火炬行动中的陆军航空队空中部队。该卡背可用于美国卡组。",
-                    "diamonds": 30,
-                    "discount": null,
-                    "endDate": null,
-                    "entitlementName": null,
-                    "fulfilAfter": null,
-                    "gold": null,
-                    "items": [
-                        {
-                            "data": {
-                                "itemType": "cardback",
-                                "name": "cardback_us_12th_airforce"
-                            },
-                            "qty": 1
-                        }
-                    ],
-                    "limit": null,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/cardback_cardback_us_12th_airforce/cardback_12th_airforce.jpg",
-                    "offerId": 6695194,
-                    "offerName": "cardback_cardback_us_12th_airforce",
-                    "priority": null,
-                    "purchased": null,
-                    "real": null,
-                    "slotType": "",
-                    "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-                    "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/cardback_cardback_us_12th_airforce/cardback_12th_airforce.jpg",
-                    "timed": null,
-                    "title": "第12航空队"
-                },
-                {
-                    "adContext": null,
-                    "bonus": null,
-                    "bonusItems": null,
-                    "checkoutId": null,
-                    "description": "钢丝钳是二战中简单却又不可或缺的突击工具。士兵与工兵常在炮火之下，使用它们剪断铁丝网，从而打开防线缺口。它们体积小巧、便于携带，在进攻战壕、掩体和加固的防线时至关重要。这款桌饰可用于任何国家。",
-                    "diamonds": 48,
-                    "discount": null,
-                    "endDate": null,
-                    "entitlementName": null,
-                    "fulfilAfter": null,
-                    "gold": null,
-                    "items": [
-                        {
-                            "data": {
-                                "itemType": "prop",
-                                "name": "item_Wirecutter"
-                            },
-                            "qty": 1
-                        }
-                    ],
-                    "limit": null,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/prop_item_Wirecutter/wirecutter_boarditem_shopimage_comp.jpg",
-                    "offerId": 6818475,
-                    "offerName": "prop_item_Wirecutter",
-                    "priority": null,
-                    "purchased": null,
-                    "real": null,
-                    "slotType": "",
-                    "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-                    "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/prop_item_Wirecutter/wirecutter_boarditem_shopimage_comp.jpg",
-                    "timed": null,
-                    "title": "钢丝钳"
+                    "title": "健身"
                 },
                 {
                     "adContext": null,
@@ -1911,14 +1392,258 @@
                     "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
                     "timed": null,
                     "title": "无风不起浪"
+                },
+                {
+                    "adContext": null,
+                    "bonus": null,
+                    "bonusItems": null,
+                    "checkoutId": null,
+                    "description": "使用此总部来自定义您的战场，该总部会更改战场桌布。舰队灵感源自海战，是Kards中推出的首个中立总部，可被所有国家使用。",
+                    "diamonds": 200,
+                    "discount": null,
+                    "endDate": null,
+                    "entitlementName": null,
+                    "fulfilAfter": null,
+                    "gold": null,
+                    "items": [
+                        {
+                            "data": {
+                                "dust": null,
+                                "isGold": null,
+                                "itemType": "card",
+                                "name": "card_location_flotilla_neutral"
+                            },
+                            "qty": 1
+                        }
+                    ],
+                    "limit": null,
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "offerId": 6796780,
+                    "offerName": "hq_card_location_flotilla_neutral",
+                    "priority": null,
+                    "purchased": null,
+                    "real": null,
+                    "slotType": "",
+                    "slotValue": null,
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "startDate": null,
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "timed": null,
+                    "title": "舰队"
+                },
+                {
+                    "adContext": null,
+                    "bonus": null,
+                    "bonusItems": null,
+                    "checkoutId": null,
+                    "description": "用一杯茶个性化您的战场。在战争期间，茶被英国人视为团结的象征。该设备可用于英国卡组。",
+                    "diamonds": 100,
+                    "discount": null,
+                    "endDate": null,
+                    "entitlementName": null,
+                    "fulfilAfter": null,
+                    "gold": null,
+                    "items": [
+                        {
+                            "data": {
+                                "itemType": "prop",
+                                "name": "item_CupOfTea"
+                            },
+                            "qty": 1
+                        }
+                    ],
+                    "limit": null,
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/prop_item_CupOfTea/t_eq_britain_cupoftea_combined.png",
+                    "offerId": 16963,
+                    "offerName": "prop_item_CupOfTea",
+                    "priority": null,
+                    "purchased": null,
+                    "real": null,
+                    "slotType": "",
+                    "slotValue": null,
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "startDate": null,
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/prop_item_CupOfTea/t_eq_britain_cupoftea_combined.png",
+                    "timed": null,
+                    "title": "一杯茶"
+                },
+                {
+                    "adContext": null,
+                    "bonus": null,
+                    "bonusItems": null,
+                    "checkoutId": null,
+                    "description": "这是对现有卡牌的卡图更改，并非卡牌本身。仅会改变卡牌的视觉风格，其效果保持不变。",
+                    "diamonds": 48,
+                    "discount": null,
+                    "endDate": null,
+                    "entitlementName": null,
+                    "fulfilAfter": null,
+                    "gold": null,
+                    "items": [
+                        {
+                            "data": {
+                                "itemType": "alt_art",
+                                "name": "alt_1_card_event_last_rites"
+                            },
+                            "qty": 1
+                        }
+                    ],
+                    "limit": null,
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "offerId": 17176,
+                    "offerName": "alt_art_alt_1_card_event_last_rites",
+                    "priority": null,
+                    "purchased": null,
+                    "real": null,
+                    "slotType": "",
+                    "slotValue": null,
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "startDate": null,
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "timed": null,
+                    "title": "最后的仪式"
+                },
+                {
+                    "adContext": null,
+                    "bonus": null,
+                    "bonusItems": null,
+                    "checkoutId": null,
+                    "description": "此卡背可用于苏联卡组。",
+                    "diamonds": 30,
+                    "discount": null,
+                    "endDate": null,
+                    "entitlementName": null,
+                    "fulfilAfter": null,
+                    "gold": null,
+                    "items": [
+                        {
+                            "data": {
+                                "itemType": "cardback",
+                                "name": "cardback_artillery_brigade"
+                            },
+                            "qty": 1
+                        }
+                    ],
+                    "limit": null,
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/cardback_cardback_artillery_brigade/cardback_mockup_artillery_b.jpg",
+                    "offerId": 6757516,
+                    "offerName": "cardback_cardback_artillery_brigade",
+                    "priority": null,
+                    "purchased": null,
+                    "real": null,
+                    "slotType": "",
+                    "slotValue": null,
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/cardback_cardback_artillery_brigade/cardback_mockup_artillery_b.jpg",
+                    "startDate": null,
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/cardback_cardback_artillery_brigade/cardback_mockup_artillery_b.jpg",
+                    "timed": null,
+                    "title": "炮兵营"
                 }
             ],
-            "startDate": "2026-06-11T11:00:00"
+            "startDate": "2026-06-18T11:00:00"
         },
         {
-            "endDate": "2026-06-12T11:00:00",
+            "endDate": "2026-06-22T11:00:00",
+            "group": 1,
+            "groupId": 3898,
+            "hidden": null,
+            "offers": [
+                {
+                    "adContext": null,
+                    "bonus": null,
+                    "bonusItems": null,
+                    "checkoutId": null,
+                    "description": "获取澳新风暴捆绑包，内含全新卡包（包括闪卡卡包）、“不走运啊，伙计”表情（可用于所有国家）、全新第 6 步兵旅普通头像和澳新军团卡背（可在游玩澳新军团时使用）。",
+                    "diamonds": 444,
+                    "discount": null,
+                    "endDate": null,
+                    "entitlementName": null,
+                    "fulfilAfter": null,
+                    "gold": null,
+                    "items": [
+                        {
+                            "data": {
+                                "itemType": "cardback",
+                                "name": "cardback_starter_anzac"
+                            },
+                            "qty": 1
+                        },
+                        {
+                            "data": {
+                                "itemType": "avatar",
+                                "name": "avatar_6th-infantry-brigade"
+                            },
+                            "qty": 1
+                        },
+                        {
+                            "data": {
+                                "itemType": "emote",
+                                "name": "emote_tough_luck_mate"
+                            },
+                            "qty": 1
+                        },
+                        {
+                            "data": {
+                                "cardCount": 7,
+                                "cardSet": "OceaniaStorm",
+                                "faction": null,
+                                "guaranteedGoldCards": 0,
+                                "itemType": "pack",
+                                "packId": null,
+                                "packIds": null,
+                                "rarityMin": {}
+                            },
+                            "qty": 7
+                        },
+                        {
+                            "data": {
+                                "cardCount": 5,
+                                "cardSet": "OceaniaStorm",
+                                "faction": null,
+                                "guaranteedGoldCards": 5,
+                                "itemType": "pack",
+                                "packId": null,
+                                "packIds": null,
+                                "rarityMin": {}
+                            },
+                            "qty": 4
+                        },
+                        {
+                            "data": {
+                                "cardCount": 5,
+                                "cardSet": "OceaniaStorm",
+                                "faction": null,
+                                "guaranteedGoldCards": 0,
+                                "itemType": "pack",
+                                "packId": null,
+                                "packIds": null,
+                                "rarityMin": {}
+                            },
+                            "qty": 7
+                        }
+                    ],
+                    "limit": 0,
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_oceania_storm_bundle/oceania_storm_bundle_square_chinese.jpg",
+                    "offerId": 6846153,
+                    "offerName": "offer_oceania_storm_bundle",
+                    "priority": 4,
+                    "purchased": null,
+                    "real": null,
+                    "slotType": "new_content",
+                    "slotValue": null,
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_oceania_storm_bundle/oceania_storm_bundle_shop_chinese.jpg",
+                    "startDate": null,
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_oceania_storm_bundle/oceania_storm_bundle_shop_chinese.jpg",
+                    "timed": null,
+                    "title": "澳新风暴捆绑包"
+                }
+            ],
+            "startDate": "2026-06-18T11:00:00"
+        },
+        {
+            "endDate": "2026-06-19T11:00:00",
             "group": 3,
-            "groupId": 3709,
+            "groupId": 3856,
             "hidden": null,
             "offers": [
                 {
@@ -1939,15 +1664,15 @@
                                 "dust": null,
                                 "isGold": null,
                                 "itemType": "card",
-                                "name": "card_unit_121st_infantry_regiment"
+                                "name": "card_unit_93rd_messina"
                             },
                             "qty": 1
                         }
                     ],
                     "limit": null,
                     "mainImage": "",
-                    "offerId": 6776397,
-                    "offerName": "card_unit_121st_infantry_regiment",
+                    "offerId": 6846586,
+                    "offerName": "card_unit_93rd_messina",
                     "priority": null,
                     "purchased": true,
                     "real": null,
@@ -1965,7 +1690,7 @@
                     "bonusItems": null,
                     "checkoutId": null,
                     "description": null,
-                    "diamonds": null,
+                    "diamonds": 2,
                     "discount": null,
                     "endDate": null,
                     "entitlementName": null,
@@ -1977,17 +1702,17 @@
                                 "dust": null,
                                 "isGold": null,
                                 "itemType": "card",
-                                "name": "card_event_winter_war"
+                                "name": "card_unit_38th_independent"
                             },
                             "qty": 1
                         }
                     ],
                     "limit": null,
                     "mainImage": "",
-                    "offerId": 6771590,
-                    "offerName": "card_event_winter_war",
+                    "offerId": 6846587,
+                    "offerName": "card_unit_38th_independent",
                     "priority": null,
-                    "purchased": true,
+                    "purchased": null,
                     "real": null,
                     "slotType": null,
                     "slotValue": null,
@@ -2015,15 +1740,15 @@
                                 "dust": null,
                                 "isGold": null,
                                 "itemType": "card",
-                                "name": "card_event_eagle_day"
+                                "name": "card_event_z_special_unit"
                             },
                             "qty": 1
                         }
                     ],
                     "limit": null,
                     "mainImage": "",
-                    "offerId": 6757788,
-                    "offerName": "card_event_eagle_day",
+                    "offerId": 6846588,
+                    "offerName": "card_event_z_special_unit",
                     "priority": null,
                     "purchased": null,
                     "real": null,
@@ -2036,12 +1761,296 @@
                     "title": null
                 }
             ],
-            "startDate": "2026-06-11T11:00:00"
+            "startDate": "2026-06-18T11:00:00"
         },
         {
-            "endDate": "2026-06-13T11:00:00",
-            "group": 2,
-            "groupId": 3740,
+            "endDate": "2026-06-22T11:00:00",
+            "group": 1,
+            "groupId": 3904,
+            "hidden": null,
+            "offers": [
+                {
+                    "adContext": null,
+                    "bonus": null,
+                    "bonusItems": null,
+                    "checkoutId": null,
+                    "description": "欢庆端午，享受特惠，获取卡包、“龙首”卡背以及“路漫漫其修远兮”表情，他们可用于所有国家。低价超值。",
+                    "diamonds": 888,
+                    "discount": null,
+                    "endDate": null,
+                    "entitlementName": null,
+                    "fulfilAfter": null,
+                    "gold": null,
+                    "items": [
+                        {
+                            "data": {
+                                "itemType": "cardback",
+                                "name": "cardback_dragonhead"
+                            },
+                            "qty": 1
+                        },
+                        {
+                            "data": {
+                                "itemType": "emote",
+                                "name": "emote_through_adversity"
+                            },
+                            "qty": 1
+                        },
+                        {
+                            "data": {
+                                "cardCount": 7,
+                                "cardSet": "OceaniaStorm",
+                                "faction": null,
+                                "guaranteedGoldCards": 0,
+                                "itemType": "pack",
+                                "packId": null,
+                                "packIds": null,
+                                "rarityMin": {}
+                            },
+                            "qty": 14
+                        },
+                        {
+                            "data": {
+                                "cardCount": 7,
+                                "cardSet": "Core",
+                                "faction": null,
+                                "guaranteedGoldCards": 0,
+                                "itemType": "pack",
+                                "packId": null,
+                                "packIds": null,
+                                "rarityMin": {}
+                            },
+                            "qty": 14
+                        },
+                        {
+                            "data": {
+                                "cardCount": 7,
+                                "cardSet": "Core",
+                                "faction": null,
+                                "guaranteedGoldCards": 5,
+                                "itemType": "pack",
+                                "packId": null,
+                                "packIds": null,
+                                "rarityMin": {}
+                            },
+                            "qty": 6
+                        }
+                    ],
+                    "limit": 0,
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_dragon_boat_festival_premium/dragonboatfest_square_premium_chinese.jpg",
+                    "offerId": 6848716,
+                    "offerName": "offer_dragon_boat_festival_premium",
+                    "priority": 1,
+                    "purchased": null,
+                    "real": null,
+                    "slotType": "best_value",
+                    "slotValue": null,
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_dragon_boat_festival_premium/dragonboatfest_shop_premium_chinese.jpg",
+                    "startDate": null,
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_dragon_boat_festival_premium/dragonboatfest_shop_premium_chinese.jpg",
+                    "timed": true,
+                    "title": "端午尊享"
+                }
+            ],
+            "startDate": "2026-06-18T11:00:00"
+        },
+        {
+            "endDate": "2026-06-22T11:00:00",
+            "group": 1,
+            "groupId": 3905,
+            "hidden": null,
+            "offers": [
+                {
+                    "adContext": null,
+                    "bonus": null,
+                    "bonusItems": null,
+                    "checkoutId": null,
+                    "description": "欢庆端午，享受特惠，获取卡包和“龙首”卡背，该卡背可用于所有国家。低价超值。",
+                    "diamonds": 150,
+                    "discount": null,
+                    "endDate": null,
+                    "entitlementName": null,
+                    "fulfilAfter": null,
+                    "gold": null,
+                    "items": [
+                        {
+                            "data": {
+                                "itemType": "cardback",
+                                "name": "cardback_dragonhead"
+                            },
+                            "qty": 1
+                        },
+                        {
+                            "data": {
+                                "cardCount": 7,
+                                "cardSet": "Core",
+                                "faction": null,
+                                "guaranteedGoldCards": 0,
+                                "itemType": "pack",
+                                "packId": null,
+                                "packIds": null,
+                                "rarityMin": {}
+                            },
+                            "qty": 2
+                        },
+                        {
+                            "data": {
+                                "cardCount": 7,
+                                "cardSet": "OceaniaStorm",
+                                "faction": null,
+                                "guaranteedGoldCards": 0,
+                                "itemType": "pack",
+                                "packId": null,
+                                "packIds": null,
+                                "rarityMin": {}
+                            },
+                            "qty": 3
+                        }
+                    ],
+                    "limit": 0,
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_dragon_boat_festival_special/dragonboatfest_square_special.jpg",
+                    "offerId": 6848728,
+                    "offerName": "offer_dragon_boat_festival_special",
+                    "priority": 2,
+                    "purchased": null,
+                    "real": null,
+                    "slotType": "just_released",
+                    "slotValue": null,
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_dragon_boat_festival_special/dragonboatfest_shop_special.jpg",
+                    "startDate": null,
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_dragon_boat_festival_special/dragonboatfest_shop_special.jpg",
+                    "timed": true,
+                    "title": "端午特惠"
+                }
+            ],
+            "startDate": "2026-06-18T11:00:00"
+        },
+        {
+            "endDate": "2026-06-22T11:00:00",
+            "group": 1,
+            "groupId": 3909,
+            "hidden": null,
+            "offers": [
+                {
+                    "adContext": null,
+                    "bonus": null,
+                    "bonusItems": null,
+                    "checkoutId": null,
+                    "description": "欢庆端午，享受特惠，获取卡包和“路漫漫其修远兮”表情，该表情可用于所有国家。低价超值。",
+                    "diamonds": 48,
+                    "discount": null,
+                    "endDate": null,
+                    "entitlementName": null,
+                    "fulfilAfter": null,
+                    "gold": null,
+                    "items": [
+                        {
+                            "data": {
+                                "itemType": "emote",
+                                "name": "emote_through_adversity"
+                            },
+                            "qty": 1
+                        },
+                        {
+                            "data": {
+                                "cardCount": 7,
+                                "cardSet": "OceaniaStorm",
+                                "faction": null,
+                                "guaranteedGoldCards": 0,
+                                "itemType": "pack",
+                                "packId": null,
+                                "packIds": null,
+                                "rarityMin": {}
+                            },
+                            "qty": 1
+                        },
+                        {
+                            "data": {
+                                "cardCount": 5,
+                                "cardSet": "Core",
+                                "faction": null,
+                                "guaranteedGoldCards": 0,
+                                "itemType": "pack",
+                                "packId": null,
+                                "packIds": null,
+                                "rarityMin": {}
+                            },
+                            "qty": 1
+                        }
+                    ],
+                    "limit": 0,
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_dragon_boat_festival_basic/02dragonboatfest_square_basic_chinese.jpg",
+                    "offerId": 6848707,
+                    "offerName": "offer_dragon_boat_festival_basic",
+                    "priority": 3,
+                    "purchased": true,
+                    "real": null,
+                    "slotType": "new_content",
+                    "slotValue": null,
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_dragon_boat_festival_basic/02dragonboatfest_shop_basic_chinese.jpg",
+                    "startDate": null,
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_dragon_boat_festival_basic/02dragonboatfest_shop_basic_chinese.jpg",
+                    "timed": true,
+                    "title": "端午基础"
+                }
+            ],
+            "startDate": "2026-06-18T13:42:00"
+        },
+        {
+            "endDate": "2026-06-20T18:00:00",
+            "group": 1,
+            "groupId": 3907,
+            "hidden": null,
+            "offers": [
+                {
+                    "adContext": null,
+                    "bonus": null,
+                    "bonusItems": null,
+                    "checkoutId": null,
+                    "description": "优惠期间无限量供应，备战经典锦标赛，在比赛中大显身手。",
+                    "diamonds": 86,
+                    "discount": null,
+                    "endDate": null,
+                    "entitlementName": null,
+                    "fulfilAfter": null,
+                    "gold": null,
+                    "items": [
+                        {
+                            "data": {
+                                "cardCount": 7,
+                                "cardSet": "Reserved",
+                                "faction": null,
+                                "guaranteedGoldCards": 0,
+                                "itemType": "pack",
+                                "packId": null,
+                                "packIds": null,
+                                "rarityMin": {}
+                            },
+                            "qty": 2
+                        }
+                    ],
+                    "limit": 1000,
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_reserve_officer_packs/reservepacks_2officers_contentpopup_comp.jpg",
+                    "offerId": 6819025,
+                    "offerName": "offer_reserve_officer_packs",
+                    "priority": 5,
+                    "purchased": null,
+                    "real": null,
+                    "slotType": "limited_time",
+                    "slotValue": null,
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_reserve_officer_packs/reservepacks_2officers_shopimage_comp.jpg",
+                    "startDate": null,
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_reserve_officer_packs/reservepacks_2officers_shopimage_comp.jpg",
+                    "timed": true,
+                    "title": "预备军官卡包"
+                }
+            ],
+            "startDate": "2026-06-19T11:00:00"
+        },
+        {
+            "endDate": "2026-06-20T11:00:00",
+            "group": 3,
+            "groupId": 3857,
             "hidden": null,
             "offers": [
                 {
@@ -2050,7 +2059,7 @@
                     "bonusItems": null,
                     "checkoutId": null,
                     "description": null,
-                    "diamonds": 350,
+                    "diamonds": null,
                     "discount": null,
                     "endDate": null,
                     "entitlementName": null,
@@ -2059,34 +2068,36 @@
                     "items": [
                         {
                             "data": {
-                                "itemType": "deck",
-                                "name": "deck_germany_old_boys"
+                                "dust": null,
+                                "isGold": null,
+                                "itemType": "card",
+                                "name": "card_event_overcast"
                             },
                             "qty": 1
                         }
                     ],
                     "limit": null,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_germany_old_boys/old-boys_shop_image.jpg",
-                    "offerId": 6846302,
-                    "offerName": "deck_deck_germany_old_boys",
+                    "mainImage": "",
+                    "offerId": 6715362,
+                    "offerName": "card_event_overcast",
                     "priority": null,
                     "purchased": null,
                     "real": null,
-                    "slotType": "",
+                    "slotType": null,
                     "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_germany_old_boys/old-boys_shop_image.jpg",
+                    "smallThumb": "",
                     "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_germany_old_boys/old-boys_shop_image.jpg",
+                    "thumbnail": "",
                     "timed": null,
-                    "title": "老男孩"
+                    "title": null
                 },
                 {
                     "adContext": null,
-                    "bonus": null,
+                    "bonus": true,
                     "bonusItems": null,
                     "checkoutId": null,
                     "description": null,
-                    "diamonds": 350,
+                    "diamonds": 2,
                     "discount": null,
                     "endDate": null,
                     "entitlementName": null,
@@ -2095,26 +2106,28 @@
                     "items": [
                         {
                             "data": {
-                                "itemType": "deck",
-                                "name": "deck_usa_its_raining_men"
+                                "dust": null,
+                                "isGold": null,
+                                "itemType": "card",
+                                "name": "card_event_area_bombardment"
                             },
                             "qty": 1
                         }
                     ],
                     "limit": null,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_usa_its_raining_men/its_raining_men_shop_image.jpg",
-                    "offerId": 6846303,
-                    "offerName": "deck_deck_usa_its_raining_men",
+                    "mainImage": "",
+                    "offerId": 6846589,
+                    "offerName": "card_event_area_bombardment",
                     "priority": null,
                     "purchased": null,
                     "real": null,
-                    "slotType": "",
+                    "slotType": null,
                     "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_usa_its_raining_men/its_raining_men_shop_image.jpg",
+                    "smallThumb": "",
                     "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_usa_its_raining_men/its_raining_men_shop_image.jpg",
+                    "thumbnail": "",
                     "timed": null,
-                    "title": "天气之子"
+                    "title": null
                 },
                 {
                     "adContext": null,
@@ -2122,7 +2135,7 @@
                     "bonusItems": null,
                     "checkoutId": null,
                     "description": null,
-                    "diamonds": 200,
+                    "diamonds": 40,
                     "discount": null,
                     "endDate": null,
                     "entitlementName": null,
@@ -2131,34 +2144,45 @@
                     "items": [
                         {
                             "data": {
-                                "itemType": "deck",
-                                "name": "deck_britain_fashionista"
+                                "dust": null,
+                                "isGold": null,
+                                "itemType": "card",
+                                "name": "card_unit_wolfhounds"
                             },
                             "qty": 1
                         }
                     ],
                     "limit": null,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_britain_fashionista/fashionista_shop_image.jpg",
-                    "offerId": 6846307,
-                    "offerName": "deck_deck_britain_fashionista",
+                    "mainImage": "",
+                    "offerId": 6846590,
+                    "offerName": "card_unit_wolfhounds",
                     "priority": null,
                     "purchased": null,
                     "real": null,
-                    "slotType": "",
-                    "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_britain_fashionista/fashionista_shop_image.jpg",
+                    "slotType": "special",
+                    "slotValue": "",
+                    "smallThumb": "",
                     "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_britain_fashionista/fashionista_shop_image.jpg",
+                    "thumbnail": "",
                     "timed": null,
-                    "title": "潮人"
-                },
+                    "title": null
+                }
+            ],
+            "startDate": "2026-06-19T11:00:00"
+        },
+        {
+            "endDate": "2026-06-20T11:00:00",
+            "group": 2,
+            "groupId": 3747,
+            "hidden": null,
+            "offers": [
                 {
                     "adContext": null,
                     "bonus": null,
                     "bonusItems": null,
                     "checkoutId": null,
-                    "description": null,
-                    "diamonds": 200,
+                    "description": "享受动态高级异画，让卡牌焕发生机。异画为视效增强，仅改变卡牌外观，不影响实际游玩。",
+                    "diamonds": 180,
                     "discount": null,
                     "endDate": null,
                     "entitlementName": null,
@@ -2167,33 +2191,177 @@
                     "items": [
                         {
                             "data": {
-                                "itemType": "deck",
-                                "name": "deck_soviet_body_building"
+                                "itemType": "alt_art",
+                                "name": "alt_2_card_unit_swordfish"
                             },
                             "qty": 1
                         }
                     ],
                     "limit": null,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_soviet_body_building/bodybuilding_shop_image.jpg",
-                    "offerId": 6846313,
-                    "offerName": "deck_deck_soviet_body_building",
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "offerId": 6848576,
+                    "offerName": "alt_art_alt_2_card_unit_swordfish",
                     "priority": null,
                     "purchased": null,
                     "real": null,
                     "slotType": "",
                     "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_soviet_body_building/bodybuilding_shop_image.jpg",
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
                     "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_soviet_body_building/bodybuilding_shop_image.jpg",
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
                     "timed": null,
-                    "title": "健身"
+                    "title": "剑鱼 Mk I"
                 },
                 {
                     "adContext": null,
                     "bonus": null,
                     "bonusItems": null,
                     "checkoutId": null,
-                    "description": null,
+                    "description": "享受动态高级异画，让卡牌焕发生机。异画为视效增强，仅改变卡牌外观，不影响实际游玩。",
+                    "diamonds": 180,
+                    "discount": null,
+                    "endDate": null,
+                    "entitlementName": null,
+                    "fulfilAfter": null,
+                    "gold": null,
+                    "items": [
+                        {
+                            "data": {
+                                "itemType": "alt_art",
+                                "name": "alt_1_card_unit_me_bf_109_g"
+                            },
+                            "qty": 1
+                        }
+                    ],
+                    "limit": null,
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "offerId": 6848586,
+                    "offerName": "alt_art_alt_1_card_unit_me_bf_109_g",
+                    "priority": null,
+                    "purchased": null,
+                    "real": null,
+                    "slotType": "",
+                    "slotValue": null,
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "startDate": null,
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "timed": null,
+                    "title": "Bf 109 E"
+                },
+                {
+                    "adContext": null,
+                    "bonus": null,
+                    "bonusItems": null,
+                    "checkoutId": null,
+                    "description": "享受动态高级异画，让卡牌焕发生机。异画为视效增强，仅改变卡牌外观，不影响实际游玩。",
+                    "diamonds": 180,
+                    "discount": null,
+                    "endDate": null,
+                    "entitlementName": null,
+                    "fulfilAfter": null,
+                    "gold": null,
+                    "items": [
+                        {
+                            "data": {
+                                "itemType": "alt_art",
+                                "name": "alt_1_card_unit_b_25_mitchell"
+                            },
+                            "qty": 1
+                        }
+                    ],
+                    "limit": null,
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "offerId": 6848587,
+                    "offerName": "alt_art_alt_1_card_unit_b_25_mitchell",
+                    "priority": null,
+                    "purchased": null,
+                    "real": null,
+                    "slotType": "",
+                    "slotValue": null,
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "startDate": null,
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "timed": null,
+                    "title": "B-25 米切尔"
+                },
+                {
+                    "adContext": null,
+                    "bonus": null,
+                    "bonusItems": null,
+                    "checkoutId": null,
+                    "description": "享受动态高级异画，让卡牌焕发生机。异画为视效增强，仅改变卡牌外观，不影响实际游玩。",
+                    "diamonds": 180,
+                    "discount": null,
+                    "endDate": null,
+                    "entitlementName": null,
+                    "fulfilAfter": null,
+                    "gold": null,
+                    "items": [
+                        {
+                            "data": {
+                                "itemType": "alt_art",
+                                "name": "alt_1_card_unit_i_16_ishak"
+                            },
+                            "qty": 1
+                        }
+                    ],
+                    "limit": null,
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "offerId": 6848588,
+                    "offerName": "alt_art_alt_1_card_unit_i_16_ishak",
+                    "priority": null,
+                    "purchased": null,
+                    "real": null,
+                    "slotType": "",
+                    "slotValue": null,
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "startDate": null,
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "timed": null,
+                    "title": "伊-16 毛驴"
+                },
+                {
+                    "adContext": null,
+                    "bonus": null,
+                    "bonusItems": null,
+                    "checkoutId": null,
+                    "description": "享受动态高级异画，让卡牌焕发生机。异画为视效增强，仅改变卡牌外观，不影响实际游玩。",
+                    "diamonds": 180,
+                    "discount": null,
+                    "endDate": null,
+                    "entitlementName": null,
+                    "fulfilAfter": null,
+                    "gold": null,
+                    "items": [
+                        {
+                            "data": {
+                                "itemType": "alt_art",
+                                "name": "alt_1_card_unit_zero"
+                            },
+                            "qty": 1
+                        }
+                    ],
+                    "limit": null,
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "offerId": 6848589,
+                    "offerName": "alt_art_alt_1_card_unit_zero",
+                    "priority": null,
+                    "purchased": null,
+                    "real": null,
+                    "slotType": "",
+                    "slotValue": null,
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "startDate": null,
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "timed": null,
+                    "title": "A6M2 零战"
+                },
+                {
+                    "adContext": null,
+                    "bonus": null,
+                    "bonusItems": null,
+                    "checkoutId": null,
+                    "description": "洗钱",
                     "diamonds": 200,
                     "discount": null,
                     "endDate": null,
@@ -2229,7 +2397,79 @@
                     "bonus": null,
                     "bonusItems": null,
                     "checkoutId": null,
-                    "description": "使用总部个性化您的战场，该总部会更改桌布。灵感来自维莱博卡日战役，该战役是德国和英国军队之间的一场坦克冲突。该总部可用于德国卡组。",
+                    "description": "战争期间，黄褐色双筒望远镜被发放给恶劣沙漠环境中作战的部队。沙漠双筒望远镜可供所有国家使用。",
+                    "diamonds": 100,
+                    "discount": null,
+                    "endDate": null,
+                    "entitlementName": null,
+                    "fulfilAfter": null,
+                    "gold": null,
+                    "items": [
+                        {
+                            "data": {
+                                "itemType": "prop",
+                                "name": "item_Binoculars"
+                            },
+                            "qty": 1
+                        }
+                    ],
+                    "limit": null,
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/prop_item_Binoculars/ger-disensglas-binocular.jpg",
+                    "offerId": 6775098,
+                    "offerName": "prop_item_Binoculars",
+                    "priority": null,
+                    "purchased": null,
+                    "real": null,
+                    "slotType": "",
+                    "slotValue": null,
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "startDate": null,
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/prop_item_Binoculars/ger-disensglas-binocular.jpg",
+                    "timed": null,
+                    "title": "沙漠双筒望远镜"
+                },
+                {
+                    "adContext": null,
+                    "bonus": null,
+                    "bonusItems": null,
+                    "checkoutId": null,
+                    "description": "第 20 战斗机联队（JG 20）是一支德国战斗机联队，于 1939 年 7 月在多贝里茨组建。它最初由两个中队组成，同年 11 月增至三个中队。该单位装备 Bf 109，曾由汉内斯 · 特劳特洛夫特上尉指挥，在法国战役期间隶属于第 2 航空队。1940 年 7 月 4 日，它被并入第 51 战斗机联队，成为其第三大队，其短暂存在就此结束。这款卡背可用于以德国为主国的卡组。",
+                    "diamonds": 30,
+                    "discount": null,
+                    "endDate": null,
+                    "entitlementName": null,
+                    "fulfilAfter": null,
+                    "gold": null,
+                    "items": [
+                        {
+                            "data": {
+                                "itemType": "cardback",
+                                "name": "cardback_jg20"
+                            },
+                            "qty": 1
+                        }
+                    ],
+                    "limit": null,
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/cardback_cardback_jg20/jg_20_1280x720.jpg",
+                    "offerId": 6810638,
+                    "offerName": "cardback_cardback_jg20",
+                    "priority": null,
+                    "purchased": null,
+                    "real": null,
+                    "slotType": "",
+                    "slotValue": null,
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+                    "startDate": null,
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/cardback_cardback_jg20/jg_20_1280x720.jpg",
+                    "timed": null,
+                    "title": "第 20 战斗机联队"
+                },
+                {
+                    "adContext": null,
+                    "bonus": null,
+                    "bonusItems": null,
+                    "checkoutId": null,
+                    "description": "使用此总部来自定义您的战场，该总部会更改战场桌布。舰队灵感源自海战，是Kards中推出的首个中立总部，可被所有国家使用。",
                     "diamonds": 200,
                     "discount": null,
                     "endDate": null,
@@ -2242,15 +2482,15 @@
                                 "dust": null,
                                 "isGold": null,
                                 "itemType": "card",
-                                "name": "card_location_villers_bocage"
+                                "name": "card_location_flotilla_neutral"
                             },
                             "qty": 1
                         }
                     ],
                     "limit": null,
                     "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-                    "offerId": 6783061,
-                    "offerName": "hq_card_location_villers_bocage",
+                    "offerId": 6796780,
+                    "offerName": "hq_card_location_flotilla_neutral",
                     "priority": null,
                     "purchased": null,
                     "real": null,
@@ -2260,15 +2500,15 @@
                     "startDate": null,
                     "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
                     "timed": null,
-                    "title": "维莱博卡日"
+                    "title": "舰队"
                 },
                 {
                     "adContext": null,
                     "bonus": null,
                     "bonusItems": null,
                     "checkoutId": null,
-                    "description": "二战期间，德军的作战口粮主要围绕野战厨房制定，但士兵们也会携带应急军用口粮，以备前线无法供应热食时使用。完整的军用口粮通常包括硬饼干、腌肉、干菜或豌豆香肠、咖啡和盐，而份量较小的半定量口粮则只包含肉类和饼干。",
-                    "diamonds": 100,
+                    "description": "使用这款普通头像在战场上脱颖而出。",
+                    "diamonds": 30,
                     "discount": null,
                     "endDate": null,
                     "entitlementName": null,
@@ -2277,16 +2517,16 @@
                     "items": [
                         {
                             "data": {
-                                "itemType": "prop",
-                                "name": "item_German_Combat_Rations"
+                                "itemType": "avatar",
+                                "name": "avatar_shellmaker"
                             },
                             "qty": 1
                         }
                     ],
                     "limit": null,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/prop_item_German_Combat_Rations/gercombatrations_boarditem_shopimage_comp.jpg",
-                    "offerId": 6840123,
-                    "offerName": "prop_item_German_Combat_Rations",
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/avatar_avatar_shellmaker/kards-nw-portrait_shellmaker.jpg",
+                    "offerId": 6796772,
+                    "offerName": "avatar_avatar_shellmaker",
                     "priority": null,
                     "purchased": null,
                     "real": null,
@@ -2294,125 +2534,17 @@
                     "slotValue": null,
                     "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
                     "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/prop_item_German_Combat_Rations/gercombatrations_boarditem_shopimage_comp.jpg",
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/avatar_avatar_shellmaker/kards-nw-portrait_shellmaker.jpg",
                     "timed": null,
-                    "title": "德国战斗口粮"
-                },
-                {
-                    "adContext": null,
-                    "bonus": null,
-                    "bonusItems": null,
-                    "checkoutId": null,
-                    "description": "自 1935 年至 1991 年，苏联元帅是苏联授予的最高军衔。只有 41 人获此殊荣。二战期间，这一军衔与朱可夫、科涅夫和罗科索夫斯基等指挥官密切相关，他们的胜利使其成为了苏联权威的有力象征。",
-                    "diamonds": 70,
-                    "discount": null,
-                    "endDate": null,
-                    "entitlementName": null,
-                    "fulfilAfter": null,
-                    "gold": null,
-                    "items": [
-                        {
-                            "data": {
-                                "itemType": "cardback",
-                                "name": "cardback_marshal"
-                            },
-                            "qty": 1
-                        }
-                    ],
-                    "limit": null,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/cardback_cardback_marshal/marshall_cardback_shopimage_comp.jpg",
-                    "offerId": 6794410,
-                    "offerName": "cardback_cardback_marshal",
-                    "priority": null,
-                    "purchased": null,
-                    "real": null,
-                    "slotType": "",
-                    "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-                    "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/cardback_cardback_marshal/marshall_cardback_shopimage_comp.jpg",
-                    "timed": null,
-                    "title": "元帅"
-                },
-                {
-                    "adContext": null,
-                    "bonus": null,
-                    "bonusItems": null,
-                    "checkoutId": null,
-                    "description": "使用这款表情个性化您的战场通信。该结束表情可用于美国卡组。",
-                    "diamonds": 45,
-                    "discount": null,
-                    "endDate": null,
-                    "entitlementName": null,
-                    "fulfilAfter": null,
-                    "gold": null,
-                    "items": [
-                        {
-                            "data": {
-                                "itemType": "emote",
-                                "name": "emote_i_shall_return"
-                            },
-                            "qty": 1
-                        }
-                    ],
-                    "limit": null,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-                    "offerId": 6794414,
-                    "offerName": "emote_emote_i_shall_return",
-                    "priority": null,
-                    "purchased": null,
-                    "real": null,
-                    "slotType": "",
-                    "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-                    "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-                    "timed": null,
-                    "title": "我会回来的"
-                },
-                {
-                    "adContext": null,
-                    "bonus": null,
-                    "bonusItems": null,
-                    "checkoutId": null,
-                    "description": "这是对现有卡牌的卡图更改，并非卡牌本身。仅会改变卡牌的视觉风格，其效果保持不变。",
-                    "diamonds": 90,
-                    "discount": null,
-                    "endDate": null,
-                    "entitlementName": null,
-                    "fulfilAfter": null,
-                    "gold": null,
-                    "items": [
-                        {
-                            "data": {
-                                "itemType": "alt_art",
-                                "name": "alt_1_card_unit_5th_brigade"
-                            },
-                            "qty": 1
-                        }
-                    ],
-                    "limit": null,
-                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-                    "offerId": 6792536,
-                    "offerName": "alt_art_alt_1_card_unit_5th_brigade",
-                    "priority": null,
-                    "purchased": null,
-                    "real": null,
-                    "slotType": "",
-                    "slotValue": null,
-                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-                    "startDate": null,
-                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-                    "timed": null,
-                    "title": "第 5 步兵旅"
+                    "title": "制弹工"
                 }
             ],
-            "startDate": "2026-06-12T11:00:00"
+            "startDate": "2026-06-19T11:00:00"
         },
         {
-            "endDate": "2026-06-13T11:00:00",
-            "group": 3,
-            "groupId": 3710,
+            "endDate": "2026-06-20T18:00:00",
+            "group": 1,
+            "groupId": 3908,
             "hidden": null,
             "offers": [
                 {
@@ -2420,8 +2552,8 @@
                     "bonus": null,
                     "bonusItems": null,
                     "checkoutId": null,
-                    "description": null,
-                    "diamonds": null,
+                    "description": "优惠期间无限量供应，备战经典锦标赛，在比赛中大显身手。",
+                    "diamonds": 28,
                     "discount": null,
                     "endDate": null,
                     "entitlementName": null,
@@ -2430,107 +2562,35 @@
                     "items": [
                         {
                             "data": {
-                                "dust": null,
-                                "isGold": null,
-                                "itemType": "card",
-                                "name": "card_event_anders_army"
+                                "cardCount": 5,
+                                "cardSet": "Reserved",
+                                "faction": null,
+                                "guaranteedGoldCards": 0,
+                                "itemType": "pack",
+                                "packId": null,
+                                "packIds": null,
+                                "rarityMin": {}
                             },
-                            "qty": 1
+                            "qty": 2
                         }
                     ],
-                    "limit": null,
-                    "mainImage": "",
-                    "offerId": 6846571,
-                    "offerName": "card_event_anders_army",
-                    "priority": null,
+                    "limit": 1000,
+                    "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_2_reserves_packs/reservepacks_2core_contentpopup_comp.jpg",
+                    "offerId": 6817819,
+                    "offerName": "offer_2_reserves_packs",
+                    "priority": 6,
                     "purchased": null,
                     "real": null,
-                    "slotType": null,
+                    "slotType": "limited_time",
                     "slotValue": null,
-                    "smallThumb": "",
+                    "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_2_reserves_packs/reservepacks_2core_shopimage_comp.jpg",
                     "startDate": null,
-                    "thumbnail": "",
-                    "timed": null,
-                    "title": null
-                },
-                {
-                    "adContext": null,
-                    "bonus": true,
-                    "bonusItems": null,
-                    "checkoutId": null,
-                    "description": null,
-                    "diamonds": 8,
-                    "discount": null,
-                    "endDate": null,
-                    "entitlementName": null,
-                    "fulfilAfter": null,
-                    "gold": null,
-                    "items": [
-                        {
-                            "data": {
-                                "dust": null,
-                                "isGold": null,
-                                "itemType": "card",
-                                "name": "card_unit_3rd_morskoi_pekhoty"
-                            },
-                            "qty": 1
-                        }
-                    ],
-                    "limit": null,
-                    "mainImage": "",
-                    "offerId": 6846572,
-                    "offerName": "card_unit_3rd_morskoi_pekhoty",
-                    "priority": null,
-                    "purchased": null,
-                    "real": null,
-                    "slotType": null,
-                    "slotValue": null,
-                    "smallThumb": "",
-                    "startDate": null,
-                    "thumbnail": "",
-                    "timed": null,
-                    "title": null
-                },
-                {
-                    "adContext": null,
-                    "bonus": null,
-                    "bonusItems": null,
-                    "checkoutId": null,
-                    "description": null,
-                    "diamonds": 40,
-                    "discount": null,
-                    "endDate": null,
-                    "entitlementName": null,
-                    "fulfilAfter": null,
-                    "gold": null,
-                    "items": [
-                        {
-                            "data": {
-                                "dust": null,
-                                "isGold": null,
-                                "itemType": "card",
-                                "name": "card_event_colossus"
-                            },
-                            "qty": 1
-                        }
-                    ],
-                    "limit": null,
-                    "mainImage": "",
-                    "offerId": 6846579,
-                    "offerName": "card_event_colossus",
-                    "priority": null,
-                    "purchased": null,
-                    "real": null,
-                    "slotType": "special",
-                    "slotValue": "",
-                    "smallThumb": "",
-                    "startDate": null,
-                    "thumbnail": "",
-                    "timed": null,
-                    "title": null
+                    "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_2_reserves_packs/reservepacks_2core_shopimage_comp.jpg",
+                    "timed": true,
+                    "title": "预备卡包"
                 }
             ],
-            "startDate": "2026-06-12T11:00:00"
+            "startDate": "2026-06-19T11:00:00"
         },
         {
             "endDate": "2099-01-01T00:00:00",
@@ -2766,7 +2826,7 @@
             "startDate": "2018-01-01T00:00:00"
         }
     ],
-    "message": "Offers for 2026-06-12T09:39:12.178355",
+    "message": "Offers for 2026-06-19T07:13:58.900589",
     "status": 200,
-    "ts": 1781257152.178355
+    "ts": 1781853238.900589
 }
