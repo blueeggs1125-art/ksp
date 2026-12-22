@@ -1,7 +1,5 @@
 
-import os
 import json
-import sys
 from pathlib import Path
 
 import requests
@@ -15,130 +13,136 @@ HOST = "https://kards.live.1939api.com"
 SESSION_URL = f"{HOST}/session"
 STORE_URL = f"{HOST}/store/v2/"
 
-# 从 GitHub Secrets 读取
-API_KEY = os.environ.get("KARDS_API_KEY")
-SESSION_PAYLOAD = os.environ.get("SESSION_PAYLOAD_JSON")
+API_KEY = "1939-kards-5dcda429f:Kards 1.62.28752.launcher"
 
 USER_AGENT = (
     "kards/++UE5+Release-5.6-Fork-CL-0 "
     "(http-eventloop) Windows/10.0.26300.1.256.64bit"
 )
 
+# ==============================
+# 文件位置
+# ==============================
+
 BASE_DIR = Path(__file__).resolve().parent
+
+PAYLOAD_FILE = BASE_DIR / "session_payload.json"
 OUTPUT_FILE = BASE_DIR / "store_v2.json"
+
+# ==============================
+# 请求头
+# ==============================
+
+HEADERS = {
+    "X-Api-Key": API_KEY,
+    "Content-Type": "application/json",
+    "Accept": "application/json",
+    "User-Agent": USER_AGENT,
+}
 
 
 def main():
 
-    print("================================")
+    print("=" * 40)
     print("       KARDS 商店采集器")
-    print("================================")
+    print("=" * 40)
 
-    # 检查 Secrets
-    if not API_KEY:
-        raise RuntimeError("缺少 KARDS_API_KEY")
+    # 1. 检查登录文件
+    if not PAYLOAD_FILE.exists():
+        print("[ERROR] 找不到 session_payload.json")
+        return
 
-    if not SESSION_PAYLOAD:
-        raise RuntimeError("缺少 SESSION_PAYLOAD_JSON")
-
-    # 解析 Session Payload
     try:
-        payload = json.loads(SESSION_PAYLOAD)
-    except json.JSONDecodeError:
-        raise RuntimeError("SESSION_PAYLOAD_JSON 格式错误")
+        with PAYLOAD_FILE.open("r", encoding="utf-8") as f:
+            payload = json.load(f)
 
-    if not isinstance(payload, dict):
-        raise RuntimeError("Session Payload 必须是 JSON 对象")
-
-    print("[INFO] API Key 已读取")
-    print("[INFO] Session Payload 已读取")
-    print("[DEBUG] Payload 顶层字段:", list(payload.keys()))
-    print("[DEBUG] User-Agent:", USER_AGENT)
-
-    # 请求头
-    headers = {
-        "X-Api-Key": API_KEY,
-        "Content-Type": "application/json",
-        "Accept": "application/json",
-        "User-Agent": USER_AGENT,
-    }
+    except Exception as e:
+        print(f"[ERROR] 登录数据读取失败：{e}")
+        return
 
     session = requests.Session()
 
-    # 获取 Session
-    print("[INFO] 正在获取 Session...")
+    # 2. 申请 JWT
+    print("\n[1/3] 正在申请 JWT...")
 
-    response = session.post(
-        SESSION_URL,
-        json=payload,
-        headers=headers,
-        timeout=30
-    )
+    try:
+        response = session.post(
+            SESSION_URL,
+            json=payload,
+            headers=HEADERS,
+            timeout=30
+        )
 
-    print("[INFO] Session HTTP 状态:", response.status_code)
+        print(f"[INFO] HTTP 状态码：{response.status_code}")
 
-    response.raise_for_status()
+        if response.status_code != 200:
+            print("[ERROR] JWT 获取失败")
+            print(response.text[:500])
+            return
 
-    result = response.json()
+        result = response.json()
+        jwt = result.get("jwt")
 
-    jwt = result.get("jwt")
+        if not jwt:
+            print("[ERROR] 响应中没有 JWT")
+            print("返回字段：", list(result.keys()))
+            return
 
-    if not jwt:
-        raise RuntimeError("服务器没有返回 JWT")
+        print("[OK] JWT 获取成功")
 
-    print("[OK] Session 获取成功")
+    except (requests.RequestException, ValueError) as e:
+        print(f"[ERROR] 登录请求失败：{e}")
+        return
 
-    # 获取商店
+    # 3. 获取商店数据
+    print("\n[2/3] 正在获取商店数据...")
+
     store_headers = {
-        **headers,
+        **HEADERS,
         "Authorization": f"JWT {jwt}",
     }
 
-    print("[INFO] 正在获取商店数据...")
-
-    response = session.get(
-        STORE_URL,
-        headers=store_headers,
-        timeout=30
-    )
-
-    print("[INFO] Store HTTP 状态:", response.status_code)
-
-    response.raise_for_status()
-
-    store_data = response.json()
-
-    if not isinstance(store_data, (dict, list)):
-        raise RuntimeError("商店数据格式异常")
-
-    # 保存 JSON
-    with OUTPUT_FILE.open("w", encoding="utf-8") as f:
-        json.dump(
-            store_data,
-            f,
-            ensure_ascii=False,
-            indent=2
+    try:
+        response = session.get(
+            STORE_URL,
+            headers=store_headers,
+            timeout=30
         )
 
-    print("[OK] 商店数据保存成功！")
-    print("[INFO] 保存位置:", OUTPUT_FILE)
-    print("[INFO] 文件大小:", OUTPUT_FILE.stat().st_size, "bytes")
-    print("[INFO] 采集任务结束。")
+        print(f"[INFO] HTTP 状态码：{response.status_code}")
+
+        if response.status_code != 200:
+            print("[ERROR] 商店获取失败")
+            print(response.text[:500])
+            return
+
+        store_data = response.json()
+
+    except (requests.RequestException, ValueError) as e:
+        print(f"[ERROR] 商店请求失败：{e}")
+        return
+
+    # 4. 保存 JSON
+    print("\n[3/3] 正在保存 JSON...")
+
+    try:
+        with OUTPUT_FILE.open("w", encoding="utf-8") as f:
+            json.dump(
+                store_data,
+                f,
+                ensure_ascii=False,
+                indent=2
+            )
+
+        print("[SUCCESS] 商店数据保存成功！")
+        print(f"[INFO] 文件位置：{OUTPUT_FILE}")
+        print(f"[INFO] 文件大小：{OUTPUT_FILE.stat().st_size} bytes")
+
+    except OSError as e:
+        print(f"[ERROR] 文件保存失败：{e}")
+
+    print("\n采集任务结束。")
 
 
 if __name__ == "__main__":
-
-    try:
-        main()
-
-    except requests.HTTPError as e:
-        print("[ERROR] HTTP 错误:", e)
-        sys.exit(1)
-
-    except requests.RequestException as e:
-        print("[ERROR] 网络请求失败:", e)
-        sys.exit(1)
-
-    except Exception as e:
-        print("[ERROR]", type(e).__name__ + ":", e)
-        sys.exit(1)
+    main()
