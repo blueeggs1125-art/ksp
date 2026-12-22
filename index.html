@@ -3,45 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f4f5f6">
-  <title>FK 1939 STORE</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="app.js" defer></script>
+  <meta name="theme-color" content="#101722">
+  <title>KARDS Store</title>
+  <link rel="stylesheet" href="src/css/main.css">
+  
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <h1>FK 1939 STORE</h1>
-      <div class="sub">KARDS 商店浏览器 · 实时商品数据</div>
+  <header class="wrap">
+    <div class="refresh">
+      <div class="refresh-label">距离本页面刷新还有</div>
+      <div id="refresh-countdown">--:--:--</div>
+    </div>
 
-      <section class="refresh-panel">
-        <div class="refresh-title">商店每日刷新时间</div>
-        <div class="refresh-grid">
-          <div class="time-box">
-            <div class="time-label">冰岛时间 Iceland</div>
-            <div class="time-value" id="icelandTime">--:--:--</div>
-            <div class="time-label">每日 23:00</div>
-          </div>
-          <div class="time-box">
-            <div class="time-label">北京时间 Beijing</div>
-            <div class="time-value" id="beijingTime">--:--:--</div>
-            <div class="time-label">次日 07:00</div>
-          </div>
-        </div>
-        <div class="refresh-note">每日商店刷新：冰岛时间 23:00 / 北京时间 07:00</div>
-      </section>
-
-      <div class="toolbar">
-        <input id="search" type="search" placeholder="搜索商品名称或描述…" autocomplete="off">
-        <select id="category" aria-label="商品分类">
-          <option value="all">全部分类</option>
-          <option value="packs">卡包</option>
-          <option value="diamonds">钻石</option>
-          <option value="pass">通票 / 登录奖励</option>
-          <option value="other">其他商品</option>
-        </select>
-        <button id="hiddenBtn" type="button">显示隐藏商品：关</button>
-      </div>
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="搜索商品…" autocomplete="off">
+      <select id="category" aria-label="商品分类">
+        <option value="all">全部分类</option>
+        <option value="packs">卡包</option>
+        <option value="diamonds">钻石</option>
+        <option value="pass">通票 / 登录奖励</option>
+        <option value="other">其他商品</option>
+      </select>
+      <button id="hiddenBtn" type="button">隐藏商品：关</button>
     </div>
   </header>
 
@@ -52,11 +35,5 @@
     </div>
     <div id="results"></div>
   </main>
-
-  <footer>
-    <div class="wrap">
-      FK 1939 STORE · 商品信息和图片地址来自商店 JSON。页面不连接游戏商店，也不执行购买操作。
-    </div>
-  </footer>
 </body>
 </html>
