@@ -38,6 +38,9 @@ def main():
     session = requests.Session()
 
     print("[INFO] 正在获取 Session...")
+    print("[DEBUG] API Key 是否存在:", bool(API_KEY))
+print("[DEBUG] Payload 顶层字段:", list(payload.keys()))
+print("[DEBUG] User-Agent:", USER_AGENT)
     response = session.post(
         SESSION_URL,
         json=payload,
