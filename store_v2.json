@@ -2105,7 +2105,7 @@
           "bonus": null,
           "bonusItems": null,
           "checkoutId": null,
-          "description": "拆开节日大礼包，迎接大批增援！用一个常备军官卡包和特别版圣诞老人头像，共庆佳节！",
+          "description": "拆开节日大礼包，迎接大批增援！用一个常备军官卡包和特别版圣诞老人头像，共庆佳节！\n\n请注意，圣诞老人头像是季节限定饰品，每年仅可在 12 月 14 日至次年 1 月 6 日期间使用。",
           "diamonds": 48,
           "discount": null,
           "endDate": null,
@@ -2134,11 +2134,11 @@
               "qty": 1
             }
           ],
-          "limit": null,
+          "limit": 0,
           "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_holiday_basic/holiday_basic_2026_square.jpg",
           "offerId": 6886917,
           "offerName": "offer_holiday_basic",
-          "priority": null,
+          "priority": 4,
           "purchased": null,
           "real": null,
           "slotType": "new_content",
@@ -2146,7 +2146,7 @@
           "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
           "startDate": null,
           "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_holiday_basic/holiday_basic_2026_shop.jpg",
-          "timed": null,
+          "timed": true,
           "title": "节日基础版"
         }
       ],
@@ -2403,7 +2403,7 @@
           "bonus": null,
           "bonusItems": null,
           "checkoutId": null,
-          "description": "拆开节日大礼包，迎接大批增援！用卡包、万能牌、特别版圣诞老人头像，以及可用于所有国家的互动式雪景球桌饰，共庆佳节！",
+          "description": "拆开节日大礼包，迎接大批增援！用卡包、万能牌、特别版圣诞老人头像，以及可用于所有国家的互动式雪景球桌饰，共庆佳节！\n\n请注意，雪景球和圣诞老人头像是季节限定饰品，每年仅可在 12 月 14 日至次年 1 月 6 日期间使用。",
           "diamonds": 888,
           "discount": null,
           "endDate": null,
@@ -2525,7 +2525,7 @@
           "bonus": null,
           "bonusItems": null,
           "checkoutId": null,
-          "description": "拆开节日大礼包，迎接大批增援！用卡包和可用于所有国家的互动式雪景球桌饰，共庆佳节！",
+          "description": "拆开节日大礼包，迎接大批增援！用卡包和可用于所有国家的互动式雪景球桌饰，共庆佳节！\n\n请注意，雪景球是季节限定饰品，每年仅可在 12 月 14 日至次年 1 月 6 日期间使用。",
           "diamonds": 99,
           "discount": null,
           "endDate": null,
@@ -2580,11 +2580,11 @@
               "qty": 1
             }
           ],
-          "limit": null,
+          "limit": 0,
           "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_holiday_special_without_receipt_image/holiday_special_2026_square.jpg",
           "offerId": 6886911,
           "offerName": "offer_holiday_special_without_receipt_image",
-          "priority": null,
+          "priority": 2,
           "purchased": null,
           "real": null,
           "slotType": "just_released",
@@ -2592,7 +2592,7 @@
           "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
           "startDate": null,
           "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_holiday_special_without_receipt_image/holiday_special_2026_shop.jpg",
-          "timed": null,
+          "timed": true,
           "title": "假日特惠"
         }
       ],
@@ -3020,9 +3020,17 @@
       "hidden": null,
       "offers": [],
       "startDate": "2018-01-01T00:00:00"
+    },
+    {
+      "endDate": "2026-12-26T19:07:31.306267",
+      "group": 0,
+      "groupId": 58668557,
+      "hidden": null,
+      "offers": [],
+      "startDate": "2026-12-23T19:07:31.306267"
     }
   ],
-  "message": "Offers for 2026-12-23T04:46:10",
+  "message": "Offers for 2026-12-23T19:07:31",
   "status": 200,
-  "ts": 1798001170
+  "ts": 1798052851
 }
