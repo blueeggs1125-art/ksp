@@ -1,4 +1,5 @@
 
+
 const $ = id => document.getElementById(id);
 
 let STORE = null;
@@ -41,42 +42,62 @@ function details(o) {
     .join(" · ");
 }
 
+// 默认商品图片
+const FALLBACK_IMAGE = "./src/assets/gunmu.JPG";
+
 function makeImage(o) {
   const box = document.createElement("div");
   box.className = "visual";
-
-  const urls = [o.mainImage, o.thumbnail, o.smallThumb].filter(
-    (u, i, a) => typeof u === "string" && u.trim() && a.indexOf(u) === i
-  );
-
-  if (!urls.length) {
-    const n = document.createElement("span");
-    n.className = "no-image";
-    n.textContent = "暂无图片";
-    box.append(n);
-    return box;
-  }
 
   const img = document.createElement("img");
   img.loading = "lazy";
   img.alt = o.title || "商品图片";
 
+  const urls = [
+    o.mainImage,
+    o.thumbnail,
+    o.smallThumb
+  ].filter((u, i, a) =>
+    typeof u === "string" &&
+    u.trim() &&
+    a.indexOf(u) === i
+  );
+
   let index = 0;
-  img.onerror = () => {
-    index++;
-    if (index < urls.length) {
-      img.src = urls[index];
-    } else {
+
+  // 默认图片也加载失败时，显示文字提示
+  function useFallback() {
+    img.onerror = () => {
       img.remove();
+
       const n = document.createElement("span");
       n.className = "no-image";
       n.textContent = "图片暂不可用";
       box.append(n);
+    };
+
+    img.src = FALLBACK_IMAGE;
+  }
+
+  // 商品图片加载失败时，尝试下一张
+  img.onerror = () => {
+    index++;
+
+    if (index < urls.length) {
+      img.src = urls[index];
+    } else {
+      useFallback();
     }
   };
 
-  img.src = urls[0];
   box.append(img);
+
+  if (urls.length > 0) {
+    img.src = urls[0];
+  } else {
+    useFallback();
+  }
+
   return box;
 }
 
@@ -162,6 +183,7 @@ function render() {
   }
 
   const groups = new Map();
+
   for (const o of visible) {
     const label = o._featured
       ? "常驻精选"
@@ -187,15 +209,24 @@ function render() {
 
     const grid = document.createElement("div");
     grid.className = "grid";
-    for (const o of items) grid.append(card(o));
+
+    for (const o of items) {
+      grid.append(card(o));
+    }
+
     root.append(grid);
   }
 }
 
 async function init() {
   try {
-    const response = await fetch("./store_v2.json", { cache: "no-store" });
-    if (!response.ok) throw new Error("HTTP " + response.status);
+    const response = await fetch("./store_v2.json", {
+      cache: "no-store"
+    });
+
+    if (!response.ok) {
+      throw new Error("HTTP " + response.status);
+    }
 
     STORE = await response.json();
     allOffers = [];
@@ -224,19 +255,24 @@ async function init() {
 
     $("hiddenBtn").addEventListener("click", () => {
       showHidden = !showHidden;
-      $("hiddenBtn").textContent = "隐藏商品：" + (showHidden ? "开" : "关");
+      $("hiddenBtn").textContent =
+        "隐藏商品：" + (showHidden ? "开" : "关");
+
       $("hiddenBtn").classList.toggle("active", showHidden);
       render();
     });
 
     render();
+
   } catch (err) {
     $("count").textContent = "JSON 读取失败";
+
     const e = document.createElement("div");
     e.className = "error";
     e.textContent =
       "无法读取 store_v2.json。请确认 JSON 与 index.html 位于同一目录，并通过 HTTP/HTTPS 打开。错误：" +
       err.message;
+
     $("results").append(e);
   }
 }
