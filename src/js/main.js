@@ -42,8 +42,8 @@ function details(o) {
     .join(" · ");
 }
 
-// 默认商品图片
-const FALLBACK_IMAGE = "./src/assets/gunmu.JPG";
+// 滚木
+const FALLBACK_IMAGE = "./src/assets/gunmu.jpg";
 
 function makeImage(o) {
   const box = document.createElement("div");
