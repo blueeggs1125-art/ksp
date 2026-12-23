@@ -129,7 +129,7 @@ main { padding-top: 2px; }
 }
 
 .visual {
-  min-height: 132px;
+  height: 180px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -137,6 +137,12 @@ main { padding-top: 2px; }
   background: rgba(0, 0, 0, .24);
 }
 
+.visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 .item img {
   display: block;
   width: 100%;
@@ -165,9 +171,4 @@ main { padding-top: 2px; }
   .item { grid-template-columns: 116px minmax(0, 1fr); }
   .visual { min-height: 122px; }
   .summary { font-size: 12px; }
-}
-.visual img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
 }
