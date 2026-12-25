@@ -2174,7 +2174,7 @@
           "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_daily_holiday_gift_nr__3_2026_2027/holiday_gift.jpg",
           "offerId": 6886713,
           "offerName": "offer_daily_holiday_gift_nr._3_2026-2027",
-          "priority": 3,
+          "priority": 1,
           "purchased": null,
           "real": null,
           "slotType": "free_gift",
@@ -2743,7 +2743,7 @@
       "startDate": "2026-12-23T19:07:31.306267"
     }
   ],
-  "message": "Offers for 2026-12-25T15:49:41",
+  "message": "Offers for 2026-12-25T21:22:41",
   "status": 200,
-  "ts": 1798213781
+  "ts": 1798233761
 }
