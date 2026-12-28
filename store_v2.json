@@ -2109,7 +2109,7 @@
             }
           ],
           "limit": 3,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_alt_art_lottery_drop/lottery_contentpopup_comp.jpg",
+          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_alt_art_lottery_drop/lottery_holidays_square.jpg",
           "offerId": 6818347,
           "offerName": "offer_alt_art_lottery_drop",
           "priority": 1,
@@ -2119,7 +2119,7 @@
           "slotValue": null,
           "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_alt_art_lottery_drop/lottery_shopimage_comp.jpg",
           "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_alt_art_lottery_drop/lottery_shopimage_comp.jpg",
+          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_alt_art_lottery_drop/lottery_holidays_shop.jpg",
           "timed": true,
           "title": "异画盲盒"
         }
@@ -2286,7 +2286,7 @@
           "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_daily_holiday_gift_nr__3_2026_2027/holiday_gift.jpg",
           "offerId": 6886716,
           "offerName": "offer_daily_holiday_gift_nr._6_2026-2027",
-          "priority": 3,
+          "priority": 1,
           "purchased": null,
           "real": null,
           "slotType": "free_gift",
@@ -2525,7 +2525,7 @@
           "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_eastern_front_special/easternfrontweekendoffer_shopimage_1280x720.jpg",
           "offerId": 6791423,
           "offerName": "offer_eastern_front_special",
-          "priority": 3,
+          "priority": 2,
           "purchased": null,
           "real": null,
           "slotType": "boost_deck",
@@ -2717,7 +2717,7 @@
           "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_eastern_reserves/ch_easternreserves_special_contentpopup_comp.jpg",
           "offerId": 6880538,
           "offerName": "offer_eastern_reserves",
-          "priority": 3,
+          "priority": 5,
           "purchased": null,
           "real": null,
           "slotType": "top_seller",
@@ -3163,7 +3163,7 @@
       "startDate": "2026-12-27T08:58:39.207868"
     }
   ],
-  "message": "Offers for 2026-12-28T06:54:59",
+  "message": "Offers for 2026-12-28T19:13:02",
   "status": 200,
-  "ts": 1798440899
+  "ts": 1798485182
 }
