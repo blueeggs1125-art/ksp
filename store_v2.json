@@ -1751,6 +1751,122 @@
     {
       "endDate": "2026-12-31T11:00:00",
       "group": 1,
+      "groupId": 4935,
+      "hidden": null,
+      "offers": [
+        {
+          "adContext": null,
+          "bonus": null,
+          "bonusItems": null,
+          "checkoutId": null,
+          "description": "以超低价抢购这份独家东线优惠！",
+          "diamonds": 999,
+          "discount": null,
+          "endDate": null,
+          "entitlementName": null,
+          "fulfilAfter": null,
+          "gold": null,
+          "items": [
+            {
+              "data": {
+                "cardCount": 7,
+                "cardSet": "OceaniaStorm",
+                "faction": null,
+                "guaranteedGoldCards": 0,
+                "itemType": "pack",
+                "packId": null,
+                "packIds": null,
+                "rarityMin": {}
+              },
+              "qty": 8
+            },
+            {
+              "data": {
+                "cardCount": 7,
+                "cardSet": "Core",
+                "faction": null,
+                "guaranteedGoldCards": 0,
+                "itemType": "pack",
+                "packId": null,
+                "packIds": null,
+                "rarityMin": {}
+              },
+              "qty": 8
+            },
+            {
+              "data": {
+                "cardCount": 7,
+                "cardSet": "Active",
+                "faction": "Germany",
+                "guaranteedGoldCards": 0,
+                "itemType": "pack",
+                "packId": null,
+                "packIds": null,
+                "rarityMin": {}
+              },
+              "qty": 6
+            },
+            {
+              "data": {
+                "cardCount": 7,
+                "cardSet": "Active",
+                "faction": "Soviet",
+                "guaranteedGoldCards": 0,
+                "itemType": "pack",
+                "packId": null,
+                "packIds": null,
+                "rarityMin": {}
+              },
+              "qty": 6
+            },
+            {
+              "data": {
+                "cardCount": 7,
+                "cardSet": "Active",
+                "faction": "Allies",
+                "guaranteedGoldCards": 0,
+                "itemType": "pack",
+                "packId": null,
+                "packIds": null,
+                "rarityMin": {}
+              },
+              "qty": 6
+            },
+            {
+              "data": {
+                "cardCount": 7,
+                "cardSet": "PermanentPool",
+                "faction": null,
+                "guaranteedGoldCards": 0,
+                "itemType": "pack",
+                "packId": null,
+                "packIds": null,
+                "rarityMin": {}
+              },
+              "qty": 8
+            }
+          ],
+          "limit": 2,
+          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_eastern_front_premium/easternfrontweekendoffer_shopimage_1280x720.jpg",
+          "offerId": 6791416,
+          "offerName": "offer_eastern_front_premium",
+          "priority": 1,
+          "purchased": null,
+          "real": null,
+          "slotType": "best_value",
+          "slotValue": null,
+          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+          "startDate": null,
+          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_eastern_front_premium/easternfrontweekendoffer_shopimage_1280x720.jpg",
+          "timed": true,
+          "title": "东线高级版"
+        }
+      ],
+      "startDate": "2026-12-28T11:00:00"
+    },
+    {
+      "endDate": "2026-12-31T11:00:00",
+      "group": 1,
       "groupId": 4936,
       "hidden": null,
       "offers": [
@@ -2064,122 +2180,6 @@
       "startDate": "2026-12-28T11:00:00"
     },
     {
-      "endDate": "2026-12-31T11:00:00",
-      "group": 1,
-      "groupId": 4935,
-      "hidden": null,
-      "offers": [
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": "以超低价抢购这份独家东线优惠！",
-          "diamonds": 999,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "OceaniaStorm",
-                "faction": null,
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 8
-            },
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "Core",
-                "faction": null,
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 8
-            },
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "Active",
-                "faction": "Germany",
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 6
-            },
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "Active",
-                "faction": "Soviet",
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 6
-            },
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "Active",
-                "faction": "Allies",
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 6
-            },
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "PermanentPool",
-                "faction": null,
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 8
-            }
-          ],
-          "limit": 2,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_eastern_front_premium/easternfrontweekendoffer_shopimage_1280x720.jpg",
-          "offerId": 6791416,
-          "offerName": "offer_eastern_front_premium",
-          "priority": 1,
-          "purchased": null,
-          "real": null,
-          "slotType": "best_value",
-          "slotValue": null,
-          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_eastern_front_premium/easternfrontweekendoffer_shopimage_1280x720.jpg",
-          "timed": true,
-          "title": "东线高级版"
-        }
-      ],
-      "startDate": "2026-12-28T11:00:00"
-    },
-    {
       "endDate": "2026-12-30T11:00:00",
       "group": 1,
       "groupId": 4865,
@@ -2453,6 +2453,73 @@
           "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/cardback_cardback_ii_corps/ii_corps.jpg",
           "timed": null,
           "title": "第二集团军"
+        }
+      ],
+      "startDate": "2026-12-29T11:00:00"
+    },
+    {
+      "endDate": "2026-12-30T11:00:00",
+      "group": 1,
+      "groupId": 4947,
+      "hidden": null,
+      "offers": [
+        {
+          "adContext": null,
+          "bonus": null,
+          "bonusItems": null,
+          "checkoutId": null,
+          "description": "享受黑色星期五特价，驾驭德国铁流。包含卡包、特殊万能牌和德国第 98 步兵师卡背。",
+          "diamonds": 99,
+          "discount": null,
+          "endDate": null,
+          "entitlementName": null,
+          "fulfilAfter": null,
+          "gold": null,
+          "items": [
+            {
+              "data": {
+                "itemType": "cardback",
+                "name": "cardback_98th-infantry-div"
+              },
+              "qty": 1
+            },
+            {
+              "data": {
+                "dust": null,
+                "isGold": false,
+                "itemType": "card",
+                "name": "card_wildcard_special"
+              },
+              "qty": 2
+            },
+            {
+              "data": {
+                "cardCount": 7,
+                "cardSet": "Active",
+                "faction": "Germany",
+                "guaranteedGoldCards": 0,
+                "itemType": "pack",
+                "packId": null,
+                "packIds": null,
+                "rarityMin": {}
+              },
+              "qty": 2
+            }
+          ],
+          "limit": 0,
+          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_german_frontline/black_friday_german_bundle_square.jpg",
+          "offerId": 6882786,
+          "offerName": "offer_german_frontline",
+          "priority": 7,
+          "purchased": null,
+          "real": null,
+          "slotType": null,
+          "slotValue": null,
+          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+          "startDate": null,
+          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_german_frontline/black_friday_german_bundle_ingameshop.jpg",
+          "timed": true,
+          "title": "德国前线"
         }
       ],
       "startDate": "2026-12-29T11:00:00"
@@ -2785,7 +2852,7 @@
       "startDate": "2026-12-27T08:58:39.207868"
     }
   ],
-  "message": "Offers for 2026-12-29T12:47:01",
+  "message": "Offers for 2026-12-29T21:19:06",
   "status": 200,
-  "ts": 1798548421
+  "ts": 1798579146
 }
