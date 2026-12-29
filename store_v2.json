@@ -241,57 +241,6 @@
     {
       "endDate": "2099-01-01T00:00:00",
       "group": 5,
-      "groupId": 74,
-      "hidden": null,
-      "offers": [
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": [
-            {
-              "data": {
-                "itemType": "diamonds"
-              },
-              "qty": 30
-            }
-          ],
-          "checkoutId": null,
-          "description": "一盒钻石内含100颗钻石。钻石可以用于在商店中购买卡包、捆绑包特惠和装备。",
-          "diamonds": null,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "itemType": "diamonds"
-              },
-              "qty": 100
-            }
-          ],
-          "limit": null,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/diamonds_m/diamond_bundle2_matchbox_productimage02.jpg",
-          "offerId": 16928,
-          "offerName": "diamonds_m",
-          "priority": null,
-          "purchased": null,
-          "real": 9.99,
-          "slotType": null,
-          "slotValue": null,
-          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/ShopAssetsPlusThumbs/Diamond_offers_10_03_2022/diamond_bundle2_matchbox_thumb.png",
-          "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/diamonds_m/diamond_bundle2_matchbox_thumb02.jpg",
-          "timed": null,
-          "title": "100钻石"
-        }
-      ],
-      "startDate": "2023-05-06T00:00:00"
-    },
-    {
-      "endDate": "2099-01-01T00:00:00",
-      "group": 5,
       "groupId": 75,
       "hidden": null,
       "offers": [
@@ -495,6 +444,57 @@
     },
     {
       "endDate": "2099-01-01T00:00:00",
+      "group": 5,
+      "groupId": 74,
+      "hidden": null,
+      "offers": [
+        {
+          "adContext": null,
+          "bonus": null,
+          "bonusItems": [
+            {
+              "data": {
+                "itemType": "diamonds"
+              },
+              "qty": 30
+            }
+          ],
+          "checkoutId": null,
+          "description": "一盒钻石内含100颗钻石。钻石可以用于在商店中购买卡包、捆绑包特惠和装备。",
+          "diamonds": null,
+          "discount": null,
+          "endDate": null,
+          "entitlementName": null,
+          "fulfilAfter": null,
+          "gold": null,
+          "items": [
+            {
+              "data": {
+                "itemType": "diamonds"
+              },
+              "qty": 100
+            }
+          ],
+          "limit": null,
+          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/diamonds_m/diamond_bundle2_matchbox_productimage02.jpg",
+          "offerId": 16928,
+          "offerName": "diamonds_m",
+          "priority": null,
+          "purchased": null,
+          "real": 9.99,
+          "slotType": null,
+          "slotValue": null,
+          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/ShopAssetsPlusThumbs/Diamond_offers_10_03_2022/diamond_bundle2_matchbox_thumb.png",
+          "startDate": null,
+          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/diamonds_m/diamond_bundle2_matchbox_thumb02.jpg",
+          "timed": null,
+          "title": "100钻石"
+        }
+      ],
+      "startDate": "2023-05-06T00:00:00"
+    },
+    {
+      "endDate": "2099-01-01T00:00:00",
       "group": 4,
       "groupId": 80,
       "hidden": null,
@@ -547,57 +547,6 @@
     {
       "endDate": "2099-01-01T00:00:00",
       "group": 4,
-      "groupId": 86,
-      "hidden": null,
-      "offers": [
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": "每个卡包内含：\n• 7 张核心卡牌\n• 至少 2 张限定或更高稀有度卡牌\n• 至少 1 张特殊或精英卡牌\n• 可能掉落万能牌和闪卡\n\n核心卡包包含您起步所需的全部卡牌。核心卡池收录了所有主国（德国、英国、苏联、美国和日本）以及所有盟国（法国、意大利、波兰和芬兰）的卡牌。军官卡包内含更多卡牌和更高稀有度的卡牌。",
-          "diamonds": 43,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": 330,
-          "items": [
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "Core",
-                "faction": null,
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 1
-            }
-          ],
-          "limit": null,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/packs_1_officer_pack___core/core_packs_officer_1_lowres2.jpg",
-          "offerId": 16974,
-          "offerName": "packs_1_officer_pack_-_core",
-          "priority": null,
-          "purchased": null,
-          "real": null,
-          "slotType": null,
-          "slotValue": null,
-          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/packs_1_officer_pack_-_core/core_packs_officer_1.jpg",
-          "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/packs_1_officer_pack___core/core_packs_officer_1_lowres2.jpg",
-          "timed": null,
-          "title": "1个军官卡包 - 核心套装"
-        }
-      ],
-      "startDate": "2023-05-09T00:00:00"
-    },
-    {
-      "endDate": "2099-01-01T00:00:00",
-      "group": 4,
       "groupId": 90,
       "hidden": null,
       "offers": [
@@ -642,6 +591,57 @@
           "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/packs_20_officer_packs___core/core_packs_officer_20_lowres2.jpg",
           "timed": null,
           "title": "20个军官卡包 - 核心套装"
+        }
+      ],
+      "startDate": "2023-05-09T00:00:00"
+    },
+    {
+      "endDate": "2099-01-01T00:00:00",
+      "group": 4,
+      "groupId": 86,
+      "hidden": null,
+      "offers": [
+        {
+          "adContext": null,
+          "bonus": null,
+          "bonusItems": null,
+          "checkoutId": null,
+          "description": "每个卡包内含：\n• 7 张核心卡牌\n• 至少 2 张限定或更高稀有度卡牌\n• 至少 1 张特殊或精英卡牌\n• 可能掉落万能牌和闪卡\n\n核心卡包包含您起步所需的全部卡牌。核心卡池收录了所有主国（德国、英国、苏联、美国和日本）以及所有盟国（法国、意大利、波兰和芬兰）的卡牌。军官卡包内含更多卡牌和更高稀有度的卡牌。",
+          "diamonds": 43,
+          "discount": null,
+          "endDate": null,
+          "entitlementName": null,
+          "fulfilAfter": null,
+          "gold": 330,
+          "items": [
+            {
+              "data": {
+                "cardCount": 7,
+                "cardSet": "Core",
+                "faction": null,
+                "guaranteedGoldCards": 0,
+                "itemType": "pack",
+                "packId": null,
+                "packIds": null,
+                "rarityMin": {}
+              },
+              "qty": 1
+            }
+          ],
+          "limit": null,
+          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/packs_1_officer_pack___core/core_packs_officer_1_lowres2.jpg",
+          "offerId": 16974,
+          "offerName": "packs_1_officer_pack_-_core",
+          "priority": null,
+          "purchased": null,
+          "real": null,
+          "slotType": null,
+          "slotValue": null,
+          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/packs_1_officer_pack_-_core/core_packs_officer_1.jpg",
+          "startDate": null,
+          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/packs_1_officer_pack___core/core_packs_officer_1_lowres2.jpg",
+          "timed": null,
+          "title": "1个军官卡包 - 核心套装"
         }
       ],
       "startDate": "2023-05-09T00:00:00"
@@ -1300,785 +1300,6 @@
       "startDate": "2026-12-08T09:17:00"
     },
     {
-      "endDate": "2026-12-28T11:00:00",
-      "group": 1,
-      "groupId": 4932,
-      "hidden": null,
-      "offers": [
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": "拆开节日大礼包，迎接大批增援！用卡包和可用于所有国家的互动式雪景球桌饰，共庆佳节！\n\n请注意，雪景球是季节限定饰品，每年仅可在 12 月 14 日至次年 1 月 6 日期间使用。",
-          "diamonds": 99,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "CallToArms",
-                "faction": null,
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 1
-            },
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "PermanentPool",
-                "faction": null,
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 1
-            },
-            {
-              "data": {
-                "cardCount": 5,
-                "cardSet": "CallToArms",
-                "faction": null,
-                "guaranteedGoldCards": 5,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 1
-            },
-            {
-              "data": {
-                "itemType": "prop",
-                "name": "item_SnowGlobe"
-              },
-              "qty": 1
-            }
-          ],
-          "limit": 0,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_holiday_special_without_receipt_image/holiday_special_2026_square.jpg",
-          "offerId": 6886911,
-          "offerName": "offer_holiday_special_without_receipt_image",
-          "priority": 2,
-          "purchased": null,
-          "real": null,
-          "slotType": "just_released",
-          "slotValue": null,
-          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_holiday_special_without_receipt_image/holiday_special_2026_shop.jpg",
-          "timed": true,
-          "title": "假日特惠"
-        }
-      ],
-      "startDate": "2026-12-23T11:00:00"
-    },
-    {
-      "endDate": "2026-12-28T11:00:00",
-      "group": 1,
-      "groupId": 4933,
-      "hidden": null,
-      "offers": [
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": "拆开节日大礼包，迎接大批增援！用一个常备军官卡包和特别版圣诞老人头像，共庆佳节！\n\n请注意，圣诞老人头像是季节限定饰品，每年仅可在 12 月 14 日至次年 1 月 6 日期间使用。",
-          "diamonds": 48,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "PermanentPool",
-                "faction": null,
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 1
-            },
-            {
-              "data": {
-                "itemType": "avatar",
-                "name": "avatar_santa"
-              },
-              "qty": 1
-            }
-          ],
-          "limit": 0,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_holiday_basic/holiday_basic_2026_square.jpg",
-          "offerId": 6886917,
-          "offerName": "offer_holiday_basic",
-          "priority": 4,
-          "purchased": null,
-          "real": null,
-          "slotType": "new_content",
-          "slotValue": null,
-          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_holiday_basic/holiday_basic_2026_shop.jpg",
-          "timed": true,
-          "title": "节日基础版"
-        }
-      ],
-      "startDate": "2026-12-23T11:00:00"
-    },
-    {
-      "endDate": "2026-12-28T11:00:00",
-      "group": 1,
-      "groupId": 4931,
-      "hidden": null,
-      "offers": [
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": "拆开节日大礼包，迎接大批增援！用卡包、万能牌、特别版圣诞老人头像，以及可用于所有国家的互动式雪景球桌饰，共庆佳节！\n\n请注意，雪景球和圣诞老人头像是季节限定饰品，每年仅可在 12 月 14 日至次年 1 月 6 日期间使用。",
-          "diamonds": 888,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "itemType": "avatar",
-                "name": "avatar_santa"
-              },
-              "qty": 1
-            },
-            {
-              "data": {
-                "itemType": "prop",
-                "name": "item_SnowGlobe"
-              },
-              "qty": 1
-            },
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "CallToArms",
-                "faction": null,
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 8
-            },
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "Core",
-                "faction": null,
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 8
-            },
-            {
-              "data": {
-                "cardCount": 5,
-                "cardSet": "CallToArms",
-                "faction": null,
-                "guaranteedGoldCards": 5,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 8
-            },
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "PermanentPool",
-                "faction": null,
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 8
-            },
-            {
-              "data": {
-                "dust": null,
-                "isGold": false,
-                "itemType": "card",
-                "name": "card_wildcard_special"
-              },
-              "qty": 2
-            },
-            {
-              "data": {
-                "dust": null,
-                "isGold": false,
-                "itemType": "card",
-                "name": "card_wildcard_elite"
-              },
-              "qty": 1
-            }
-          ],
-          "limit": 0,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_holiday_premium_2026/holiday_big-bundle_2026_square.jpg",
-          "offerId": 6886735,
-          "offerName": "offer_holiday_premium_2026",
-          "priority": 1,
-          "purchased": null,
-          "real": null,
-          "slotType": "best_value",
-          "slotValue": null,
-          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_holiday_premium_2026/holiday_big-bundle_2026_shop.jpg",
-          "timed": true,
-          "title": "假日尊享"
-        }
-      ],
-      "startDate": "2026-12-23T11:00:00"
-    },
-    {
-      "endDate": "2026-12-28T11:00:00",
-      "group": 1,
-      "groupId": 4942,
-      "hidden": null,
-      "offers": [
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": "本次限时优惠内含 7 个日本卡包，其中一包必出一张日本精英卡牌。",
-          "diamonds": 98,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "cardCount": 5,
-                "cardSet": "Active",
-                "faction": "Japan",
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 6
-            },
-            {
-              "data": {
-                "cardCount": 5,
-                "cardSet": "Active",
-                "faction": "Japan",
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {
-                  "Unique": 1
-                }
-              },
-              "qty": 1
-            }
-          ],
-          "limit": 1,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_7_japanese_packs___1_guaranteed_elite/7_national_japan_1_elite_v2.jpg",
-          "offerId": 6796875,
-          "offerName": "offer_7_japanese_packs_-_1_guaranteed_elite",
-          "priority": 2,
-          "purchased": null,
-          "real": null,
-          "slotType": "top_seller",
-          "slotValue": null,
-          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_7_japanese_packs___1_guaranteed_elite/7_national_japan_1_elite_v2.jpg",
-          "timed": null,
-          "title": "7 个日本卡包 - 1 张保底精英"
-        }
-      ],
-      "startDate": "2026-12-26T11:00:00"
-    },
-    {
-      "endDate": "2026-12-28T11:00:00",
-      "group": 1,
-      "groupId": 4934,
-      "hidden": null,
-      "offers": [
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": "只需 48 钻石就可获取随机桌饰，好好犒劳自己！无论稀有度是普通、特殊还是精英，下表中所有桌饰的掉落概率全部相同。此外，我们已设置重复保护，确保每次掉落的都是您尚未拥有的独特好礼。请注意，部分桌饰为特定国家/地区限定。摇奖三连，好运连连！\n\n奖励一览：\n皇家空军手表（全新精英饰品）\n德国空军手表\n和平缔造者\n银元打火机\n莫洛托夫鸡尾酒\n日本遮阳帽\n锡制咖啡杯\n美旗打火机\n一杯茶\n德国医护兵头盔\n“露西”打火机\n“贝蒂”打火机\nM2 破片手榴弹\nK98 刺刀\n九七式手榴弹\n英国伞兵护目镜\n英国突击队匕首\n美国野战水壶\n耳机\n苏联船帽\nM24 木柄手榴弹\nTT-33 手枪\n日本便当盒\n美国 M3 格斗刀\nPPSh-41 冲锋枪（组合弹鼓）\n苏联 NR-40 军刀\n威尔洛德 MK II\n九八式军刀\n德国防毒面具罐\n毛瑟 C96 手枪\nM3 冲锋枪\n日本短刀\n星标打火机\n短刀（无鞘）\n闪亮短刀\n摩斯电键\n信号枪\n刺刀（带护套）\n锈斑鲁格尔手枪\n弹药袋\n德国餐盒\n一四式南部手枪\n沙漠双筒望远镜\nRGD-33 手榴弹\n指虎刀\n柯尔特 1908 型\nT. Mi. 42 地雷\n战堡风扇\n法国匕首\nRG-42 手榴弹\n德国战斗口粮\n英国一战 P1907 刺刀\nRG-41 手榴弹\n施泰尔 1912\n铁锤和铁砧\n美国骑兵马刀\n钢丝钳\nSteamboat Willie 打火机\n金发女郎打火机\n斜边帽\n炸药\n军队水壶\n瓦尔特 P38\n折扇\n伞兵弹簧刀\n铆钉枪\n苏联引爆器盒\n46 型冲锋火焰喷射器",
-          "diamonds": 48,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "itemType": "lootbox",
-                "lootTable": "board_item_lottery_drop_2025",
-                "pityCount": null,
-                "pityRandom": false,
-                "pitySkipFirst": false
-              },
-              "qty": 1
-            }
-          ],
-          "limit": 3,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_board_item___lottery_drop/lottery_holidays_square.jpg",
-          "offerId": 6811366,
-          "offerName": "offer_board_item_-_lottery_drop",
-          "priority": 1,
-          "purchased": null,
-          "real": null,
-          "slotType": null,
-          "slotValue": null,
-          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_board_item___lottery_drop/lottery_holidays_shop.jpg",
-          "timed": true,
-          "title": "桌饰 - 盲盒"
-        }
-      ],
-      "startDate": "2026-12-26T11:00:00"
-    },
-    {
-      "endDate": "2026-12-28T11:00:00",
-      "group": 2,
-      "groupId": 4608,
-      "hidden": null,
-      "offers": [
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": "战火号召版",
-          "diamonds": 350,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "itemType": "deck",
-                "name": "deck_soviet_what_doesnt_kill_you"
-              },
-              "qty": 1
-            }
-          ],
-          "limit": null,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_soviet_what_doesnt_kill_you/what_doesnt_kill_you_shop_image.jpg",
-          "offerId": 6884548,
-          "offerName": "deck_deck_soviet_what_doesnt_kill_you",
-          "priority": null,
-          "purchased": null,
-          "real": null,
-          "slotType": "",
-          "slotValue": null,
-          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_soviet_what_doesnt_kill_you/what_doesnt_kill_you_shop_image.jpg",
-          "timed": null,
-          "title": "自强自爱"
-        },
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": "使用这个可改变战场场景的总部，打造你的专属战场。硫磺岛的灵感来自火山环带，是一个中立总部，所有国家都可以使用。",
-          "diamonds": 100,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "dust": null,
-                "isGold": null,
-                "itemType": "card",
-                "name": "card_location_iwo_jima_neutral"
-              },
-              "qty": 1
-            }
-          ],
-          "limit": null,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "offerId": 6876730,
-          "offerName": "hq_card_location_iwo_jima_neutral",
-          "priority": null,
-          "purchased": null,
-          "real": null,
-          "slotType": "",
-          "slotValue": null,
-          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "timed": null,
-          "title": "硫磺岛"
-        },
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": "在战争的头几年，由于其机组人员的战斗经验和飞机的操纵质量，日本在大多数战场上享有空中优势。此卡背可用于以日本为主国的卡组。",
-          "diamonds": 30,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "itemType": "cardback",
-                "name": "cardback_japanese_army_airforce"
-              },
-              "qty": 1
-            }
-          ],
-          "limit": null,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/cardback_cardback_japanese_army_airforce/cardback_japenese_airforce.jpg",
-          "offerId": 6694581,
-          "offerName": "cardback_cardback_japanese_army_airforce",
-          "priority": null,
-          "purchased": null,
-          "real": null,
-          "slotType": "",
-          "slotValue": null,
-          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/cardback_cardback_japanese_army_airforce/cardback_japenese_airforce.jpg",
-          "timed": null,
-          "title": "日本空军"
-        },
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": "使用此表情个性化您的战场通信。该差劲表情可用于任何国家。",
-          "diamonds": 20,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "itemType": "emote",
-                "name": "emote_lady_luck"
-              },
-              "qty": 1
-            }
-          ],
-          "limit": null,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "offerId": 17243,
-          "offerName": "emote_emote_lady_luck",
-          "priority": null,
-          "purchased": null,
-          "real": null,
-          "slotType": "",
-          "slotValue": null,
-          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "timed": null,
-          "title": "幸运女神不在我这边"
-        },
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": "这是对现有卡牌的卡图更改，并非卡牌本身。仅会改变卡牌的视觉风格，其效果保持不变。",
-          "diamonds": 48,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "itemType": "alt_art",
-                "name": "alt_1_card_unit_swordfish"
-              },
-              "qty": 1
-            }
-          ],
-          "limit": null,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "offerId": 17200,
-          "offerName": "alt_art_alt_1_card_unit_swordfish",
-          "priority": null,
-          "purchased": null,
-          "real": null,
-          "slotType": "",
-          "slotValue": null,
-          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "timed": null,
-          "title": "剑鱼 Mk I"
-        },
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": "宽边软帽于 19 世纪 80 年代进入澳大利亚军队，1903 年正式成为澳军制式军帽。其帽檐宽大，可以遮阳挡雨，帽檐一侧通常向上翻起，这样士兵背枪时就不会磕碰。二战期间，这款帽子已经和澳新军团紧密绑定，尤其代表澳大利亚部队，尽管新西兰也有使用同类军帽。它十分适配炎热气候，在整个二战期间，始终是澳大利亚军人极具辨识度的象征。这款互动式桌饰可用于所有国家。",
-          "diamonds": 48,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "itemType": "prop",
-                "name": "item_Slouch_hat"
-              },
-              "qty": 1
-            }
-          ],
-          "limit": null,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/prop_item_Slouch_hat/boarditem_slouchhat_contentpopup_comp.jpg",
-          "offerId": 6865569,
-          "offerName": "prop_item_Slouch_hat",
-          "priority": null,
-          "purchased": null,
-          "real": null,
-          "slotType": "",
-          "slotValue": null,
-          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/prop_item_Slouch_hat/boarditem_slouchhat_contentpopup_comp.jpg",
-          "timed": null,
-          "title": "宽边软帽"
-        }
-      ],
-      "startDate": "2026-12-27T11:00:00"
-    },
-    {
-      "endDate": "2026-12-28T11:00:00",
-      "group": 1,
-      "groupId": 4863,
-      "hidden": null,
-      "offers": [
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": "KARDS 指挥官，假日快乐！12 月 23 日至 1 月 3 日，邀您参与节庆活动，领取商店每日免费好礼。",
-          "diamonds": null,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "cardCount": 5,
-                "cardSet": "Core",
-                "faction": null,
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 1
-            }
-          ],
-          "limit": 1,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_daily_holiday_gift_nr__3_2026_2027/holiday_gift.jpg",
-          "offerId": 6886715,
-          "offerName": "offer_daily_holiday_gift_nr._5_2026-2027",
-          "priority": 1,
-          "purchased": null,
-          "real": null,
-          "slotType": "free_gift",
-          "slotValue": null,
-          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_daily_holiday_gift_nr__3_2026_2027/holiday_gift.jpg",
-          "timed": true,
-          "title": "每日假日好礼 nr. 5"
-        }
-      ],
-      "startDate": "2026-12-27T11:00:00"
-    },
-    {
-      "endDate": "2026-12-28T11:00:00",
-      "group": 3,
-      "groupId": 4789,
-      "hidden": null,
-      "offers": [
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": null,
-          "diamonds": null,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "dust": null,
-                "isGold": null,
-                "itemType": "card",
-                "name": "card_unit_merril_marauder"
-              },
-              "qty": 1
-            }
-          ],
-          "limit": null,
-          "mainImage": "",
-          "offerId": 6884361,
-          "offerName": "card_unit_merril_marauder",
-          "priority": null,
-          "purchased": null,
-          "real": null,
-          "slotType": null,
-          "slotValue": null,
-          "smallThumb": "",
-          "startDate": null,
-          "thumbnail": "",
-          "timed": null,
-          "title": null
-        },
-        {
-          "adContext": null,
-          "bonus": true,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": null,
-          "diamonds": 8,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "dust": null,
-                "isGold": null,
-                "itemType": "card",
-                "name": "card_event_u_16"
-              },
-              "qty": 1
-            }
-          ],
-          "limit": null,
-          "mainImage": "",
-          "offerId": 6796082,
-          "offerName": "card_event_u_16",
-          "priority": null,
-          "purchased": null,
-          "real": null,
-          "slotType": null,
-          "slotValue": null,
-          "smallThumb": "",
-          "startDate": null,
-          "thumbnail": "",
-          "timed": null,
-          "title": null
-        },
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": null,
-          "diamonds": 100,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "dust": null,
-                "isGold": null,
-                "itemType": "card",
-                "name": "card_unit_125_border_defense"
-              },
-              "qty": 1
-            }
-          ],
-          "limit": null,
-          "mainImage": "",
-          "offerId": 6884359,
-          "offerName": "card_unit_125_border_defense",
-          "priority": null,
-          "purchased": null,
-          "real": null,
-          "slotType": "special",
-          "slotValue": "",
-          "smallThumb": "",
-          "startDate": null,
-          "thumbnail": "",
-          "timed": null,
-          "title": null
-        }
-      ],
-      "startDate": "2026-12-27T11:00:00"
-    },
-    {
       "endDate": "2026-12-30T11:00:00",
       "group": 1,
       "groupId": 4943,
@@ -2122,6 +1343,233 @@
           "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_alt_art_lottery_drop/lottery_holidays_shop.jpg",
           "timed": true,
           "title": "异画盲盒"
+        }
+      ],
+      "startDate": "2026-12-28T11:00:00"
+    },
+    {
+      "endDate": "2026-12-29T11:00:00",
+      "group": 2,
+      "groupId": 4609,
+      "hidden": null,
+      "offers": [
+        {
+          "adContext": null,
+          "bonus": null,
+          "bonusItems": null,
+          "checkoutId": null,
+          "description": "战火号召版",
+          "diamonds": 200,
+          "discount": null,
+          "endDate": null,
+          "entitlementName": null,
+          "fulfilAfter": null,
+          "gold": null,
+          "items": [
+            {
+              "data": {
+                "itemType": "deck",
+                "name": "deck_germany_colonel_muster"
+              },
+              "qty": 1
+            }
+          ],
+          "limit": null,
+          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_germany_colonel_muster/colonel_muster_shop_image.jpg",
+          "offerId": 6884558,
+          "offerName": "deck_deck_germany_colonel_muster",
+          "priority": null,
+          "purchased": null,
+          "real": null,
+          "slotType": "",
+          "slotValue": null,
+          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+          "startDate": null,
+          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_germany_colonel_muster/colonel_muster_shop_image.jpg",
+          "timed": null,
+          "title": "集集国王"
+        },
+        {
+          "adContext": null,
+          "bonus": null,
+          "bonusItems": null,
+          "checkoutId": null,
+          "description": "使用总部个性化您的战场，该总部会更改桌布。取材自达尔文要塞，它是二战期间盟军在澳大利亚的重要前哨基地。该中立总部可用于所有主国。",
+          "diamonds": 100,
+          "discount": null,
+          "endDate": null,
+          "entitlementName": null,
+          "fulfilAfter": null,
+          "gold": null,
+          "items": [
+            {
+              "data": {
+                "dust": null,
+                "isGold": null,
+                "itemType": "card",
+                "name": "card_location_fortress_darwin_neutral"
+              },
+              "qty": 1
+            }
+          ],
+          "limit": null,
+          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+          "offerId": 6863788,
+          "offerName": "hq_card_location_fortress_darwin_neutral",
+          "priority": null,
+          "purchased": null,
+          "real": null,
+          "slotType": "",
+          "slotValue": null,
+          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+          "startDate": null,
+          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+          "timed": null,
+          "title": "达尔文要塞"
+        },
+        {
+          "adContext": null,
+          "bonus": null,
+          "bonusItems": null,
+          "checkoutId": null,
+          "description": "使用日本遮阳帽个性化您的战场。该遮阳帽的设计是为了遮蔽佩戴者的头部和脸部，使其免受阳光照射。该设备可用于日本卡组。",
+          "diamonds": 100,
+          "discount": null,
+          "endDate": null,
+          "entitlementName": null,
+          "fulfilAfter": null,
+          "gold": null,
+          "items": [
+            {
+              "data": {
+                "itemType": "prop",
+                "name": "item_JapanesePithHelmet"
+              },
+              "qty": 1
+            }
+          ],
+          "limit": null,
+          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/prop_item_JapanesePithHelmet/t_eq_jpn_pithhelmet.png",
+          "offerId": 17182,
+          "offerName": "prop_item_JapanesePithHelmet",
+          "priority": null,
+          "purchased": null,
+          "real": null,
+          "slotType": "",
+          "slotValue": null,
+          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+          "startDate": null,
+          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/prop_item_JapanesePithHelmet/t_eq_jpn_pithhelmet.png",
+          "timed": null,
+          "title": "日本遮阳帽"
+        },
+        {
+          "adContext": null,
+          "bonus": null,
+          "bonusItems": null,
+          "checkoutId": null,
+          "description": "这款特殊卡背可用于意大利盟国的卡组。",
+          "diamonds": 70,
+          "discount": null,
+          "endDate": null,
+          "entitlementName": null,
+          "fulfilAfter": null,
+          "gold": null,
+          "items": [
+            {
+              "data": {
+                "itemType": "cardback",
+                "name": "cardback_starter_italy"
+              },
+              "qty": 1
+            }
+          ],
+          "limit": null,
+          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/cardback_cardback_starter_italy/italy_special.jpg",
+          "offerId": 6778652,
+          "offerName": "cardback_cardback_starter_italy",
+          "priority": null,
+          "purchased": null,
+          "real": null,
+          "slotType": "",
+          "slotValue": null,
+          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+          "startDate": null,
+          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/cardback_cardback_starter_italy/italy_special.jpg",
+          "timed": null,
+          "title": "意大利特殊"
+        },
+        {
+          "adContext": null,
+          "bonus": null,
+          "bonusItems": null,
+          "checkoutId": null,
+          "description": "这是对现有卡牌的卡图更改，并非卡牌本身。仅会改变卡牌的视觉风格，其效果保持不变。",
+          "diamonds": 48,
+          "discount": null,
+          "endDate": null,
+          "entitlementName": null,
+          "fulfilAfter": null,
+          "gold": null,
+          "items": [
+            {
+              "data": {
+                "itemType": "alt_art",
+                "name": "alt_1_card_event_carpet_bombing"
+              },
+              "qty": 1
+            }
+          ],
+          "limit": null,
+          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/alt_art_alt_1_card_event_carpet_bombing/zippo_usa_product_image.jpg",
+          "offerId": 16924,
+          "offerName": "alt_art_alt_1_card_event_carpet_bombing",
+          "priority": null,
+          "purchased": null,
+          "real": null,
+          "slotType": "",
+          "slotValue": null,
+          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/alt_art_alt_1_card_event_carpet_bombing/carpet_bombing.jpg",
+          "startDate": null,
+          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/alt_art_alt_1_card_event_carpet_bombing/fabric.png",
+          "timed": null,
+          "title": "地毯式轰炸"
+        },
+        {
+          "adContext": null,
+          "bonus": null,
+          "bonusItems": null,
+          "checkoutId": null,
+          "description": "使用这款普通头像在战场上脱颖而出。",
+          "diamonds": 30,
+          "discount": null,
+          "endDate": null,
+          "entitlementName": null,
+          "fulfilAfter": null,
+          "gold": null,
+          "items": [
+            {
+              "data": {
+                "itemType": "avatar",
+                "name": "avatar_imperial_strength"
+              },
+              "qty": 1
+            }
+          ],
+          "limit": null,
+          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/avatar_avatar_imperial_strength/avatar_imperial_strength.jpg",
+          "offerId": 6790695,
+          "offerName": "avatar_avatar_imperial_strength",
+          "priority": null,
+          "purchased": null,
+          "real": null,
+          "slotType": "",
+          "slotValue": null,
+          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+          "startDate": null,
+          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/avatar_avatar_imperial_strength/avatar_imperial_strength.jpg",
+          "timed": null,
+          "title": "帝国之力"
         }
       ],
       "startDate": "2026-12-28T11:00:00"
@@ -2296,122 +1744,6 @@
           "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_daily_holiday_gift_nr__3_2026_2027/holiday_gift.jpg",
           "timed": true,
           "title": "每日假日好礼 nr. 6"
-        }
-      ],
-      "startDate": "2026-12-28T11:00:00"
-    },
-    {
-      "endDate": "2026-12-31T11:00:00",
-      "group": 1,
-      "groupId": 4935,
-      "hidden": null,
-      "offers": [
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": "以超低价抢购这份独家东线优惠！",
-          "diamonds": 999,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "OceaniaStorm",
-                "faction": null,
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 8
-            },
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "Core",
-                "faction": null,
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 8
-            },
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "Active",
-                "faction": "Germany",
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 6
-            },
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "Active",
-                "faction": "Soviet",
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 6
-            },
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "Active",
-                "faction": "Allies",
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 6
-            },
-            {
-              "data": {
-                "cardCount": 7,
-                "cardSet": "PermanentPool",
-                "faction": null,
-                "guaranteedGoldCards": 0,
-                "itemType": "pack",
-                "packId": null,
-                "packIds": null,
-                "rarityMin": {}
-              },
-              "qty": 8
-            }
-          ],
-          "limit": 2,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_eastern_front_premium/easternfrontweekendoffer_shopimage_1280x720.jpg",
-          "offerId": 6791416,
-          "offerName": "offer_eastern_front_premium",
-          "priority": 1,
-          "purchased": null,
-          "real": null,
-          "slotType": "best_value",
-          "slotValue": null,
-          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_eastern_front_premium/easternfrontweekendoffer_shopimage_1280x720.jpg",
-          "timed": true,
-          "title": "东线高级版"
         }
       ],
       "startDate": "2026-12-28T11:00:00"
@@ -2732,9 +2064,9 @@
       "startDate": "2026-12-28T11:00:00"
     },
     {
-      "endDate": "2026-12-29T11:00:00",
-      "group": 2,
-      "groupId": 4609,
+      "endDate": "2026-12-31T11:00:00",
+      "group": 1,
+      "groupId": 4935,
       "hidden": null,
       "offers": [
         {
@@ -2742,7 +2074,174 @@
           "bonus": null,
           "bonusItems": null,
           "checkoutId": null,
-          "description": "战火号召版",
+          "description": "以超低价抢购这份独家东线优惠！",
+          "diamonds": 999,
+          "discount": null,
+          "endDate": null,
+          "entitlementName": null,
+          "fulfilAfter": null,
+          "gold": null,
+          "items": [
+            {
+              "data": {
+                "cardCount": 7,
+                "cardSet": "OceaniaStorm",
+                "faction": null,
+                "guaranteedGoldCards": 0,
+                "itemType": "pack",
+                "packId": null,
+                "packIds": null,
+                "rarityMin": {}
+              },
+              "qty": 8
+            },
+            {
+              "data": {
+                "cardCount": 7,
+                "cardSet": "Core",
+                "faction": null,
+                "guaranteedGoldCards": 0,
+                "itemType": "pack",
+                "packId": null,
+                "packIds": null,
+                "rarityMin": {}
+              },
+              "qty": 8
+            },
+            {
+              "data": {
+                "cardCount": 7,
+                "cardSet": "Active",
+                "faction": "Germany",
+                "guaranteedGoldCards": 0,
+                "itemType": "pack",
+                "packId": null,
+                "packIds": null,
+                "rarityMin": {}
+              },
+              "qty": 6
+            },
+            {
+              "data": {
+                "cardCount": 7,
+                "cardSet": "Active",
+                "faction": "Soviet",
+                "guaranteedGoldCards": 0,
+                "itemType": "pack",
+                "packId": null,
+                "packIds": null,
+                "rarityMin": {}
+              },
+              "qty": 6
+            },
+            {
+              "data": {
+                "cardCount": 7,
+                "cardSet": "Active",
+                "faction": "Allies",
+                "guaranteedGoldCards": 0,
+                "itemType": "pack",
+                "packId": null,
+                "packIds": null,
+                "rarityMin": {}
+              },
+              "qty": 6
+            },
+            {
+              "data": {
+                "cardCount": 7,
+                "cardSet": "PermanentPool",
+                "faction": null,
+                "guaranteedGoldCards": 0,
+                "itemType": "pack",
+                "packId": null,
+                "packIds": null,
+                "rarityMin": {}
+              },
+              "qty": 8
+            }
+          ],
+          "limit": 2,
+          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_eastern_front_premium/easternfrontweekendoffer_shopimage_1280x720.jpg",
+          "offerId": 6791416,
+          "offerName": "offer_eastern_front_premium",
+          "priority": 1,
+          "purchased": null,
+          "real": null,
+          "slotType": "best_value",
+          "slotValue": null,
+          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+          "startDate": null,
+          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_eastern_front_premium/easternfrontweekendoffer_shopimage_1280x720.jpg",
+          "timed": true,
+          "title": "东线高级版"
+        }
+      ],
+      "startDate": "2026-12-28T11:00:00"
+    },
+    {
+      "endDate": "2026-12-30T11:00:00",
+      "group": 1,
+      "groupId": 4865,
+      "hidden": null,
+      "offers": [
+        {
+          "adContext": null,
+          "bonus": null,
+          "bonusItems": null,
+          "checkoutId": null,
+          "description": "KARDS 指挥官，假日快乐！12 月 23 日至 1 月 3 日，邀您参与节庆活动，领取商店每日免费好礼。",
+          "diamonds": null,
+          "discount": null,
+          "endDate": null,
+          "entitlementName": null,
+          "fulfilAfter": null,
+          "gold": null,
+          "items": [
+            {
+              "data": {
+                "cardCount": 5,
+                "cardSet": "Active",
+                "faction": "Allies",
+                "guaranteedGoldCards": 0,
+                "itemType": "pack",
+                "packId": null,
+                "packIds": null,
+                "rarityMin": {}
+              },
+              "qty": 1
+            }
+          ],
+          "limit": 1,
+          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_daily_holiday_gift_nr__3_2026_2027/holiday_gift.jpg",
+          "offerId": 6886718,
+          "offerName": "offer_daily_holiday_gift_nr._7_2026-2027",
+          "priority": 1,
+          "purchased": null,
+          "real": null,
+          "slotType": "free_gift",
+          "slotValue": null,
+          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+          "startDate": null,
+          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/offer_daily_holiday_gift_nr__3_2026_2027/holiday_gift.jpg",
+          "timed": true,
+          "title": "每日假日好礼 nr. 7"
+        }
+      ],
+      "startDate": "2026-12-29T11:00:00"
+    },
+    {
+      "endDate": "2026-12-30T11:00:00",
+      "group": 2,
+      "groupId": 4875,
+      "hidden": null,
+      "offers": [
+        {
+          "adContext": null,
+          "bonus": null,
+          "bonusItems": null,
+          "checkoutId": null,
+          "description": "词条快打",
           "diamonds": 200,
           "discount": null,
           "endDate": null,
@@ -2753,15 +2252,15 @@
             {
               "data": {
                 "itemType": "deck",
-                "name": "deck_germany_colonel_muster"
+                "name": "deck_soviet_kombat_keywords"
               },
               "qty": 1
             }
           ],
           "limit": null,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_germany_colonel_muster/colonel_muster_shop_image.jpg",
-          "offerId": 6884558,
-          "offerName": "deck_deck_germany_colonel_muster",
+          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_soviet_kombat_keywords/kombat_keywords_store.jpg",
+          "offerId": 6810563,
+          "offerName": "deck_deck_soviet_kombat_keywords",
           "priority": null,
           "purchased": null,
           "real": null,
@@ -2769,17 +2268,89 @@
           "slotValue": null,
           "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
           "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_germany_colonel_muster/colonel_muster_shop_image.jpg",
+          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/deck_deck_soviet_kombat_keywords/kombat_keywords_store.jpg",
           "timed": null,
-          "title": "集集国王"
+          "title": "词条快打"
         },
         {
           "adContext": null,
           "bonus": null,
           "bonusItems": null,
           "checkoutId": null,
-          "description": "使用总部个性化您的战场，该总部会更改桌布。取材自达尔文要塞，它是二战期间盟军在澳大利亚的重要前哨基地。该中立总部可用于所有主国。",
-          "diamonds": 100,
+          "description": "使用这款特殊头像在战场上脱颖而出。",
+          "diamonds": 70,
+          "discount": null,
+          "endDate": null,
+          "entitlementName": null,
+          "fulfilAfter": null,
+          "gold": null,
+          "items": [
+            {
+              "data": {
+                "itemType": "avatar",
+                "name": "avatar_la_decima"
+              },
+              "qty": 1
+            }
+          ],
+          "limit": null,
+          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/avatar_avatar_la_decima/t_portrait_special_regia-marina.jpg",
+          "offerId": 6790968,
+          "offerName": "avatar_avatar_la_decima",
+          "priority": null,
+          "purchased": null,
+          "real": null,
+          "slotType": "",
+          "slotValue": null,
+          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+          "startDate": null,
+          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/avatar_avatar_la_decima/t_portrait_special_regia-marina.jpg",
+          "timed": null,
+          "title": "意大利海军"
+        },
+        {
+          "adContext": null,
+          "bonus": null,
+          "bonusItems": null,
+          "checkoutId": null,
+          "description": "享受动态高级异画，让卡牌焕发生机。异画为视效增强，仅改变卡牌外观，不影响实际游玩。",
+          "diamonds": 180,
+          "discount": null,
+          "endDate": null,
+          "entitlementName": null,
+          "fulfilAfter": null,
+          "gold": null,
+          "items": [
+            {
+              "data": {
+                "itemType": "alt_art",
+                "name": "alt_1_card_unit_6th_motor_rifles"
+              },
+              "qty": 1
+            }
+          ],
+          "limit": null,
+          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+          "offerId": 6878460,
+          "offerName": "alt_art_alt_1_card_unit_6th_motor_rifles",
+          "priority": null,
+          "purchased": null,
+          "real": null,
+          "slotType": "",
+          "slotValue": null,
+          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+          "startDate": null,
+          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+          "timed": null,
+          "title": "摩托化步兵第 15 团"
+        },
+        {
+          "adContext": null,
+          "bonus": null,
+          "bonusItems": null,
+          "checkoutId": null,
+          "description": "使用总部个性化您的战场，该总部会更改桌布。灵感来自阿拉姆哈勒法战役，蒙哥马利的第八集团军在该战役中阻止了隆美尔的非洲军团的进攻。该总部可用于英国卡组。",
+          "diamonds": 200,
           "discount": null,
           "endDate": null,
           "entitlementName": null,
@@ -2791,15 +2362,15 @@
                 "dust": null,
                 "isGold": null,
                 "itemType": "card",
-                "name": "card_location_fortress_darwin_neutral"
+                "name": "card_location_alam_el_halfa"
               },
               "qty": 1
             }
           ],
           "limit": null,
           "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "offerId": 6863788,
-          "offerName": "hq_card_location_fortress_darwin_neutral",
+          "offerId": 6790050,
+          "offerName": "hq_card_location_alam_el_halfa",
           "priority": null,
           "purchased": null,
           "real": null,
@@ -2809,15 +2380,15 @@
           "startDate": null,
           "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
           "timed": null,
-          "title": "达尔文要塞"
+          "title": "阿拉姆哈勒法"
         },
         {
           "adContext": null,
           "bonus": null,
           "bonusItems": null,
           "checkoutId": null,
-          "description": "使用日本遮阳帽个性化您的战场。该遮阳帽的设计是为了遮蔽佩戴者的头部和脸部，使其免受阳光照射。该设备可用于日本卡组。",
-          "diamonds": 100,
+          "description": "使用此表情个性化您的战场通信。该批评表情可用于德国卡组。",
+          "diamonds": 20,
           "discount": null,
           "endDate": null,
           "entitlementName": null,
@@ -2826,16 +2397,16 @@
           "items": [
             {
               "data": {
-                "itemType": "prop",
-                "name": "item_JapanesePithHelmet"
+                "itemType": "emote",
+                "name": "emote_achtung"
               },
               "qty": 1
             }
           ],
           "limit": null,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/prop_item_JapanesePithHelmet/t_eq_jpn_pithhelmet.png",
-          "offerId": 17182,
-          "offerName": "prop_item_JapanesePithHelmet",
+          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
+          "offerId": 17178,
+          "offerName": "emote_emote_achtung",
           "priority": null,
           "purchased": null,
           "real": null,
@@ -2843,88 +2414,16 @@
           "slotValue": null,
           "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
           "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/prop_item_JapanesePithHelmet/t_eq_jpn_pithhelmet.png",
+          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
           "timed": null,
-          "title": "日本遮阳帽"
+          "title": "敬礼！"
         },
         {
           "adContext": null,
           "bonus": null,
           "bonusItems": null,
           "checkoutId": null,
-          "description": "这款特殊卡背可用于意大利盟国的卡组。",
-          "diamonds": 70,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "itemType": "cardback",
-                "name": "cardback_starter_italy"
-              },
-              "qty": 1
-            }
-          ],
-          "limit": null,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/cardback_cardback_starter_italy/italy_special.jpg",
-          "offerId": 6778652,
-          "offerName": "cardback_cardback_starter_italy",
-          "priority": null,
-          "purchased": null,
-          "real": null,
-          "slotType": "",
-          "slotValue": null,
-          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
-          "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/cardback_cardback_starter_italy/italy_special.jpg",
-          "timed": null,
-          "title": "意大利特殊"
-        },
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": "这是对现有卡牌的卡图更改，并非卡牌本身。仅会改变卡牌的视觉风格，其效果保持不变。",
-          "diamonds": 48,
-          "discount": null,
-          "endDate": null,
-          "entitlementName": null,
-          "fulfilAfter": null,
-          "gold": null,
-          "items": [
-            {
-              "data": {
-                "itemType": "alt_art",
-                "name": "alt_1_card_event_carpet_bombing"
-              },
-              "qty": 1
-            }
-          ],
-          "limit": null,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/alt_art_alt_1_card_event_carpet_bombing/zippo_usa_product_image.jpg",
-          "offerId": 16924,
-          "offerName": "alt_art_alt_1_card_event_carpet_bombing",
-          "priority": null,
-          "purchased": null,
-          "real": null,
-          "slotType": "",
-          "slotValue": null,
-          "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/alt_art_alt_1_card_event_carpet_bombing/carpet_bombing.jpg",
-          "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/alt_art_alt_1_card_event_carpet_bombing/fabric.png",
-          "timed": null,
-          "title": "地毯式轰炸"
-        },
-        {
-          "adContext": null,
-          "bonus": null,
-          "bonusItems": null,
-          "checkoutId": null,
-          "description": "使用这款普通头像在战场上脱颖而出。",
+          "description": "第二集团军于索尔兹伯里动员，动员了两个未准备的步兵师。第二集团军的标志是一个关于指挥官的名字的视觉双关，敏锐的渔夫。此卡背可用于英国卡组。",
           "diamonds": 30,
           "discount": null,
           "endDate": null,
@@ -2934,16 +2433,16 @@
           "items": [
             {
               "data": {
-                "itemType": "avatar",
-                "name": "avatar_imperial_strength"
+                "itemType": "cardback",
+                "name": "cardback_ii_corps"
               },
               "qty": 1
             }
           ],
           "limit": null,
-          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/avatar_avatar_imperial_strength/avatar_imperial_strength.jpg",
-          "offerId": 6790695,
-          "offerName": "avatar_avatar_imperial_strength",
+          "mainImage": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/cardback_cardback_ii_corps/ii_corps.jpg",
+          "offerId": 6796773,
+          "offerName": "cardback_cardback_ii_corps",
           "priority": null,
           "purchased": null,
           "real": null,
@@ -2951,12 +2450,135 @@
           "slotValue": null,
           "smallThumb": "https://d3t4xohaeg8xj9.cloudfront.net/kards/",
           "startDate": null,
-          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/avatar_avatar_imperial_strength/avatar_imperial_strength.jpg",
+          "thumbnail": "https://d3t4xohaeg8xj9.cloudfront.net/kards/store/offer/cardback_cardback_ii_corps/ii_corps.jpg",
           "timed": null,
-          "title": "帝国之力"
+          "title": "第二集团军"
         }
       ],
-      "startDate": "2026-12-28T11:00:00"
+      "startDate": "2026-12-29T11:00:00"
+    },
+    {
+      "endDate": "2026-12-30T11:00:00",
+      "group": 3,
+      "groupId": 4791,
+      "hidden": null,
+      "offers": [
+        {
+          "adContext": null,
+          "bonus": null,
+          "bonusItems": null,
+          "checkoutId": null,
+          "description": null,
+          "diamonds": null,
+          "discount": null,
+          "endDate": null,
+          "entitlementName": null,
+          "fulfilAfter": null,
+          "gold": null,
+          "items": [
+            {
+              "data": {
+                "dust": null,
+                "isGold": null,
+                "itemType": "card",
+                "name": "card_event_guerilla_warfare_school"
+              },
+              "qty": 1
+            }
+          ],
+          "limit": null,
+          "mainImage": "",
+          "offerId": 6866537,
+          "offerName": "card_event_guerilla_warfare_school",
+          "priority": null,
+          "purchased": null,
+          "real": null,
+          "slotType": null,
+          "slotValue": null,
+          "smallThumb": "",
+          "startDate": null,
+          "thumbnail": "",
+          "timed": null,
+          "title": null
+        },
+        {
+          "adContext": null,
+          "bonus": true,
+          "bonusItems": null,
+          "checkoutId": null,
+          "description": null,
+          "diamonds": 8,
+          "discount": null,
+          "endDate": null,
+          "entitlementName": null,
+          "fulfilAfter": null,
+          "gold": null,
+          "items": [
+            {
+              "data": {
+                "dust": null,
+                "isGold": null,
+                "itemType": "card",
+                "name": "card_unit_the_silent_seventh"
+              },
+              "qty": 1
+            }
+          ],
+          "limit": null,
+          "mainImage": "",
+          "offerId": 6854657,
+          "offerName": "card_unit_the_silent_seventh",
+          "priority": null,
+          "purchased": null,
+          "real": null,
+          "slotType": null,
+          "slotValue": null,
+          "smallThumb": "",
+          "startDate": null,
+          "thumbnail": "",
+          "timed": null,
+          "title": null
+        },
+        {
+          "adContext": null,
+          "bonus": null,
+          "bonusItems": null,
+          "checkoutId": null,
+          "description": null,
+          "diamonds": 40,
+          "discount": null,
+          "endDate": null,
+          "entitlementName": null,
+          "fulfilAfter": null,
+          "gold": null,
+          "items": [
+            {
+              "data": {
+                "dust": null,
+                "isGold": null,
+                "itemType": "card",
+                "name": "card_event_italian_human_torpedo"
+              },
+              "qty": 1
+            }
+          ],
+          "limit": null,
+          "mainImage": "",
+          "offerId": 6740207,
+          "offerName": "card_event_italian_human_torpedo",
+          "priority": null,
+          "purchased": null,
+          "real": null,
+          "slotType": "special",
+          "slotValue": null,
+          "smallThumb": "",
+          "startDate": null,
+          "thumbnail": "",
+          "timed": null,
+          "title": null
+        }
+      ],
+      "startDate": "2026-12-29T11:00:00"
     },
     {
       "endDate": "2099-01-01T00:00:00",
@@ -3163,7 +2785,7 @@
       "startDate": "2026-12-27T08:58:39.207868"
     }
   ],
-  "message": "Offers for 2026-12-28T19:13:02",
+  "message": "Offers for 2026-12-29T03:02:58",
   "status": 200,
-  "ts": 1798485182
+  "ts": 1798513378
 }
