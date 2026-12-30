@@ -2890,9 +2890,17 @@
       "hidden": null,
       "offers": [],
       "startDate": "2018-01-01T00:00:00"
+    },
+    {
+      "endDate": "2027-01-02T15:14:36.013082",
+      "group": 0,
+      "groupId": 58844691,
+      "hidden": null,
+      "offers": [],
+      "startDate": "2026-12-30T15:14:36.013082"
     }
   ],
-  "message": "Offers for 2026-12-30T11:59:04",
+  "message": "Offers for 2026-12-30T19:42:25",
   "status": 200,
-  "ts": 1798631944
+  "ts": 1798659745
 }
